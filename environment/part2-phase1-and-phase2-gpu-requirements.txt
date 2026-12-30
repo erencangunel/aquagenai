@@ -1,0 +1,16 @@
+# Part 2 (Phase 1 and Phase 2), GPU environment, installed with pip into a venv.
+# Exported as used on the cluster; torch was taken from the site wheel and is not pinned here.
+torch
+# The project spec pinned fair-esm==0.4.0. That release has no ESM-2 loader;
+# esm.pretrained.esm2_t33_650M_UR50D exists in fair-esm 2.0.0.
+fair-esm==2.0.0
+scikit-learn>=1.4
+pandas
+numpy
+pyarrow
+scipy
+goatools
+umap-learn
+matplotlib
+pyyaml
+faiss-cpu

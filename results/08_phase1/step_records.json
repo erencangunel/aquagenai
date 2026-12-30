@@ -1,0 +1,72 @@
+{
+  "00_inspect": {
+    "fasta_in_n0": 0.9876256886931191,
+    "n0_in_fasta": 1.0,
+    "n_proteins": 710585,
+    "n_species": 25,
+    "nonstandard_residues": 11648,
+    "passed": true
+  },
+  "01_build_index": {
+    "dark_count_relative_diff": 0.0,
+    "dark_file": 7852,
+    "dark_in_index": 7852,
+    "dark_strict": 7852,
+    "n_proteins": 710585,
+    "set_counts": {
+      "consensus": 603313,
+      "none": 9283,
+      "partial": 79205,
+      "unannotated": 18784
+    }
+  },
+  "03_split": {
+    "counts": {
+      "test": 61663,
+      "train": 482489,
+      "val": 59161
+    },
+    "hogs": {
+      "test": 2621,
+      "train": 20968,
+      "val": 2621
+    },
+    "n_consensus": 603313
+  },
+  "04_make_labels": {
+    "go_min_positive_count": 212,
+    "mask_go": 509621,
+    "mask_pfam": 637088,
+    "n_go": 117,
+    "n_pfam": 1000,
+    "pfam_last_positive_count": 150
+  },
+  "05_train_mlp": {
+    "best_epoch": 33,
+    "best_val_auprc_mean": 0.8006753834889309,
+    "epochs_ran": 37
+  },
+  "06_baselines": {
+    "composition_best_val_auprc": 0.5396784423060299,
+    "knn_train": 200000,
+    "prior_go_median": 0.0062592909671366215,
+    "prior_pfam_median": 0.0006156493909657001,
+    "train_before_subsample": 482489,
+    "val_prior_go_auprc": 0.12554397598275097,
+    "val_prior_pfam_auprc": 0.006439171197569163
+  },
+  "07_thresholds": {
+    "models": [
+      "mlp",
+      "knn",
+      "composition",
+      "prior"
+    ],
+    "n_val": 59161
+  },
+  "09_evaluate": {
+    "named": 119,
+    "partial_proteins": 79205,
+    "test_proteins": 61663
+  }
+}

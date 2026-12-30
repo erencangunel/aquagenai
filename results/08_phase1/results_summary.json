@@ -1,0 +1,361 @@
+{
+  "assumptions": [
+    "Test Fmax maximises F on the reported split and is not used to call proteins.",
+    "Coverage calls use validation thresholds only.",
+    "Empty products are not counted as named.",
+    "Jaccard of two empty sets is 1.",
+    "Partial proteins that share a HOG with train are kept and counted in the log."
+  ],
+  "coverage": [
+    {
+      "description": "InterProScan",
+      "frac_excl_gar": 0.9675990638926512,
+      "frac_incl_gar": 0.9675990638926512,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 691801,
+      "n_pos_excl_gar": 669386,
+      "n_pos_incl_gar": 669386,
+      "row_id": "interpro"
+    },
+    {
+      "description": "eggNOG",
+      "frac_excl_gar": 0.9223215924810748,
+      "frac_incl_gar": 0.9223215924810748,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 691801,
+      "n_pos_excl_gar": 638063,
+      "n_pos_incl_gar": 638063,
+      "row_id": "eggnog"
+    },
+    {
+      "description": "DIAMOND",
+      "frac_excl_gar": 0.9277335534351642,
+      "frac_incl_gar": 0.9277335534351642,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 691801,
+      "n_pos_excl_gar": 641807,
+      "n_pos_incl_gar": 641807,
+      "row_id": "diamond"
+    },
+    {
+      "description": "all three tools",
+      "frac_excl_gar": 0.8720903843735409,
+      "frac_incl_gar": 0.8720903843735409,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 691801,
+      "n_pos_excl_gar": 603313,
+      "n_pos_incl_gar": 603313,
+      "row_id": "all_three"
+    },
+    {
+      "description": "none of the three tools",
+      "frac_excl_gar": 0.0134185987010715,
+      "frac_incl_gar": 0.0134185987010715,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 691801,
+      "n_pos_excl_gar": 9283,
+      "n_pos_incl_gar": 9283,
+      "row_id": "none"
+    },
+    {
+      "description": "ESM-2 + MLP (P>=0.80)",
+      "frac_excl_gar": 0.8753254187259053,
+      "frac_incl_gar": 0.8749115165673353,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 710585,
+      "n_pos_excl_gar": 605551,
+      "n_pos_incl_gar": 621699,
+      "row_id": "mlp_p80"
+    },
+    {
+      "description": "ESM-2 + MLP (Fmax threshold)",
+      "frac_excl_gar": 0.8615468899293294,
+      "frac_incl_gar": 0.860880823546796,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 710585,
+      "n_pos_excl_gar": 596019,
+      "n_pos_incl_gar": 611729,
+      "row_id": "mlp_fmax"
+    },
+    {
+      "description": "ESM-2 k-NN (P>=0.80)",
+      "frac_excl_gar": 0.8514616197432499,
+      "frac_incl_gar": 0.8510593384324183,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 710585,
+      "n_pos_excl_gar": 589042,
+      "n_pos_incl_gar": 604750,
+      "row_id": "knn_p80"
+    },
+    {
+      "description": "three tools union ESM-2+MLP (P>=0.80)",
+      "frac_excl_gar": 0.9957820240213587,
+      "frac_incl_gar": 0.9921839048108249,
+      "n_den_excl_gar": 691801,
+      "n_den_incl_gar": 710585,
+      "n_pos_excl_gar": 688883,
+      "n_pos_incl_gar": 705031,
+      "row_id": "union_tools_mlp"
+    },
+    {
+      "description": "none-set rescued by MLP (P>=0.80)",
+      "frac_excl_gar": 0.6856619627275665,
+      "frac_incl_gar": 0.6856619627275665,
+      "n_den_excl_gar": 9283,
+      "n_den_incl_gar": 9283,
+      "n_pos_excl_gar": 6365,
+      "n_pos_incl_gar": 6365,
+      "row_id": "rescued_none"
+    }
+  ],
+  "dark_jaccard_thresholded": {
+    "n_families": 415,
+    "n_perm": 1000,
+    "null_mean": 0.246725917634494,
+    "null_std": 0.014536815838357114,
+    "observed": 0.5801761285521769,
+    "pvalue": 0.000999000999000999
+  },
+  "dark_jaccard_top1": {
+    "n_families": 219,
+    "n_perm": 1000,
+    "null_mean": 0.07720589170953795,
+    "null_std": 0.01267759440513987,
+    "observed": 0.4499926301799791,
+    "pvalue": 0.000999000999000999
+  },
+  "figures": [
+    "coverage_bars.png",
+    "dark_coverage_by_tier.png",
+    "dark_family_consistency.png",
+    "partial_set.png",
+    "per_term_auprc.png",
+    "precision_coverage_curve.png",
+    "test_metrics.png",
+    "training_curves.png",
+    "umap_embeddings.png"
+  ],
+  "n_go_terms": 117,
+  "n_pfam_terms": 1000,
+  "named_representatives": 119,
+  "seed": 42,
+  "steps": {
+    "00_inspect": {
+      "fasta_in_n0": 0.9876256886931191,
+      "n0_in_fasta": 1.0,
+      "n_proteins": 710585,
+      "n_species": 25,
+      "nonstandard_residues": 11648,
+      "passed": true
+    },
+    "01_build_index": {
+      "dark_count_relative_diff": 0.0,
+      "dark_file": 7852,
+      "dark_in_index": 7852,
+      "dark_strict": 7852,
+      "n_proteins": 710585,
+      "set_counts": {
+        "consensus": 603313,
+        "none": 9283,
+        "partial": 79205,
+        "unannotated": 18784
+      }
+    },
+    "03_split": {
+      "counts": {
+        "test": 61663,
+        "train": 482489,
+        "val": 59161
+      },
+      "hogs": {
+        "test": 2621,
+        "train": 20968,
+        "val": 2621
+      },
+      "n_consensus": 603313
+    },
+    "04_make_labels": {
+      "go_min_positive_count": 212,
+      "mask_go": 509621,
+      "mask_pfam": 637088,
+      "n_go": 117,
+      "n_pfam": 1000,
+      "pfam_last_positive_count": 150
+    },
+    "05_train_mlp": {
+      "best_epoch": 33,
+      "best_val_auprc_mean": 0.8006753834889309,
+      "epochs_ran": 37
+    },
+    "06_baselines": {
+      "composition_best_val_auprc": 0.5396784423060299,
+      "knn_train": 200000,
+      "prior_go_median": 0.0062592909671366215,
+      "prior_pfam_median": 0.0006156493909657001,
+      "train_before_subsample": 482489,
+      "val_prior_go_auprc": 0.12554397598275097,
+      "val_prior_pfam_auprc": 0.006439171197569163
+    },
+    "07_thresholds": {
+      "models": [
+        "mlp",
+        "knn",
+        "composition",
+        "prior"
+      ],
+      "n_val": 59161
+    }
+  },
+  "test_metrics": [
+    {
+      "coverage_at_val_threshold": 0.7441103314392025,
+      "fmax": 0.7835387060153818,
+      "fmax_precision": 0.8612434353777104,
+      "fmax_recall": 0.7186952296849379,
+      "fmax_threshold_on_this_split": 0.59,
+      "head": "go",
+      "macro_auprc": 0.47291226973240214,
+      "micro_auprc": 0.7745714817201631,
+      "model": "mlp",
+      "n_called": 36797,
+      "n_proteins_masked": 49451,
+      "n_terms_macro": 110,
+      "note": "fmax_threshold_on_this_split is a metric on this split; calls use the validation threshold",
+      "precision_at_val_threshold": 0.7664266108650161,
+      "recall_at_val_threshold": 0.7262136903494911
+    },
+    {
+      "coverage_at_val_threshold": 0.6360007411025584,
+      "fmax": 0.8254831766405747,
+      "fmax_precision": 0.8720209929305266,
+      "fmax_recall": 0.7836609394149077,
+      "fmax_threshold_on_this_split": 0.37,
+      "head": "pfam",
+      "macro_auprc": 0.8181013247652669,
+      "micro_auprc": 0.856344268313465,
+      "model": "mlp",
+      "n_called": 37760,
+      "n_proteins_masked": 59371,
+      "n_terms_macro": 635,
+      "note": "fmax_threshold_on_this_split is a metric on this split; calls use the validation threshold",
+      "precision_at_val_threshold": 0.7323792908333427,
+      "recall_at_val_threshold": 0.6617369141840042
+    },
+    {
+      "coverage_at_val_threshold": 0.6855877535338012,
+      "fmax": 0.7326919170667084,
+      "fmax_precision": 0.8140236632189511,
+      "fmax_recall": 0.6661360975754069,
+      "fmax_threshold_on_this_split": 0.6,
+      "head": "go",
+      "macro_auprc": 0.3870674860039308,
+      "micro_auprc": 0.6552419613224276,
+      "model": "knn",
+      "n_called": 33903,
+      "n_proteins_masked": 49451,
+      "n_terms_macro": 110,
+      "note": "fmax_threshold_on_this_split is a metric on this split; calls use the validation threshold",
+      "precision_at_val_threshold": 0.7764648233124475,
+      "recall_at_val_threshold": 0.6479584431361081
+    },
+    {
+      "coverage_at_val_threshold": 0.588704923279042,
+      "fmax": 0.7876629404080299,
+      "fmax_precision": 0.8807815897124742,
+      "fmax_recall": 0.7123512132110015,
+      "fmax_threshold_on_this_split": 0.7,
+      "head": "pfam",
+      "macro_auprc": 0.7441345970594595,
+      "micro_auprc": 0.7784823932785521,
+      "model": "knn",
+      "n_called": 34952,
+      "n_proteins_masked": 59371,
+      "n_terms_macro": 635,
+      "note": "fmax_threshold_on_this_split is a metric on this split; calls use the validation threshold",
+      "precision_at_val_threshold": 0.787292163947291,
+      "recall_at_val_threshold": 0.6140906095271176
+    },
+    {
+      "coverage_at_val_threshold": 0.0,
+      "fmax": 0.19615778179268398,
+      "fmax_precision": 0.14533983134820327,
+      "fmax_recall": 0.3016184046572813,
+      "fmax_threshold_on_this_split": 0.08,
+      "head": "go",
+      "macro_auprc": 0.018936835545195343,
+      "micro_auprc": 0.12153834942436147,
+      "model": "prior",
+      "n_called": 0,
+      "n_proteins_masked": 49451,
+      "n_terms_macro": 110,
+      "note": "fmax_threshold_on_this_split is a metric on this split; calls use the validation threshold",
+      "precision_at_val_threshold": 0.0,
+      "recall_at_val_threshold": 0.0
+    },
+    {
+      "coverage_at_val_threshold": 0.0,
+      "fmax": 0.03451304629065388,
+      "fmax_precision": 0.02401003857101952,
+      "fmax_recall": 0.06135023912801691,
+      "fmax_threshold_on_this_split": 0.02,
+      "head": "pfam",
+      "macro_auprc": 0.00184686789342924,
+      "micro_auprc": 0.0074782372368661565,
+      "model": "prior",
+      "n_called": 0,
+      "n_proteins_masked": 59371,
+      "n_terms_macro": 635,
+      "note": "fmax_threshold_on_this_split is a metric on this split; calls use the validation threshold",
+      "precision_at_val_threshold": 0.0,
+      "recall_at_val_threshold": 0.0
+    },
+    {
+      "coverage_at_val_threshold": 0.5048431780954885,
+      "fmax": 0.5608415508746152,
+      "fmax_precision": 0.646785424124975,
+      "fmax_recall": 0.49505887324105985,
+      "fmax_threshold_on_this_split": 0.35,
+      "head": "go",
+      "macro_auprc": 0.27926951433994446,
+      "micro_auprc": 0.550849698360258,
+      "model": "composition",
+      "n_called": 24965,
+      "n_proteins_masked": 49451,
+      "n_terms_macro": 110,
+      "note": "fmax_threshold_on_this_split is a metric on this split; calls use the validation threshold",
+      "precision_at_val_threshold": 0.7527061695898066,
+      "recall_at_val_threshold": 0.41372745751705853
+    },
+    {
+      "coverage_at_val_threshold": 0.3393912853076418,
+      "fmax": 0.54181745866329,
+      "fmax_precision": 0.6742845045463566,
+      "fmax_recall": 0.4528520787780047,
+      "fmax_threshold_on_this_split": 0.18,
+      "head": "pfam",
+      "macro_auprc": 0.4757462801964715,
+      "micro_auprc": 0.5508335970506258,
+      "model": "composition",
+      "n_called": 20150,
+      "n_proteins_masked": 59371,
+      "n_terms_macro": 635,
+      "note": "fmax_threshold_on_this_split is a metric on this split; calls use the validation threshold",
+      "precision_at_val_threshold": 0.7180751775106614,
+      "recall_at_val_threshold": 0.3191123451705462
+    }
+  ],
+  "versions": {
+    "PyYAML": "6.0.3",
+    "fair-esm": "2.0.0",
+    "faiss-cpu": "not-installed",
+    "goatools": "1.6.9",
+    "matplotlib": "3.10.9",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "torch": "2.6.0+cu124",
+    "umap-learn": "0.6.0"
+  }
+}

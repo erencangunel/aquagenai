@@ -1,0 +1,58 @@
+# =====================================================================
+# AQUAGENAI — Snakemake Pipeline (FAZ 0-3)
+# =====================================================================
+# Calistirma:
+#   cd ${AQUAGENAI_WORK_ROOT}
+#   snakemake \
+#       --profile profiles/slurm \
+#       --configfile workflow/config.yaml \
+#       --use-conda --use-envmodules \
+#       --conda-prefix /path/to/shared/conda/envs
+#
+# Dry-run:
+#   snakemake -n --configfile workflow/config.yaml
+# =====================================================================
+
+from pathlib import Path
+
+configfile: "workflow/config.yaml"
+
+# ---------------------------------------------------------------------
+# Shared helpers + constants
+# ---------------------------------------------------------------------
+include: "rules/common.smk"
+
+# ---------------------------------------------------------------------
+# Rule modules
+# ---------------------------------------------------------------------
+include: "rules/00_decompress.smk"
+include: "rules/01_qc.smk"
+include: "rules/02_chunk.smk"
+include: "rules/03_annotate.smk"
+include: "rules/04_esm2.smk"
+include: "rules/05_gold.smk"
+include: "rules/06_features.smk"
+
+# ---------------------------------------------------------------------
+# Top-level target
+# ---------------------------------------------------------------------
+rule all:
+    input:
+        # FAZ 0 — temiz protein.faa + QC
+        expand(RESULTS / "qc/busco/{species}/short_summary.txt",           species=SPECIES),
+        expand(RESULTS / "qc/seqkit/{species}.stats.tsv",                  species=SPECIES),
+
+        # FAZ 1 — her tur icin birlesik (chunk'lar merge edilmis) anotasyonlar
+        expand(RESULTS / "annotations/hmmer/{species}.pfam.tbl",           species=SPECIES),
+        expand(RESULTS / "annotations/diamond/{species}.swissprot.tsv",    species=SPECIES),
+        expand(RESULTS / "annotations/interpro/{species}.tsv",             species=SPECIES),
+        expand(RESULTS / "annotations/eggnog/{species}.emapper.annotations", species=SPECIES),
+
+        # FAZ 1 — ESM-2 embedding
+        expand(RESULTS / "embeddings/esm2/{species}.h5",                   species=SPECIES),
+
+        # FAZ 2 — gold standard labels
+        RESULTS / "labels/gold_standard.parquet",
+
+        # FAZ 3 — meta-feature tablosu (ML tarafinin girdi dosyasi)
+        RESULTS / "meta_features.parquet",

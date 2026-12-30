@@ -1,0 +1,26 @@
+species	scientific_name	common_name	ncbi_taxid	order	family	lineage_clade	has_4R_WGD	has_independent_WGD	is_outgroup	habitat	climate_zone	trophic_guild
+atlantic_bluefin_tuna	Thunnus thynnus	Atlantic bluefin tuna	8237	Scombriformes	Scombridae	Pelagiaria	False	False	False	marine_brackish	subtropical	piscivore
+southern_bluefin_tuna	Thunnus maccoyii	Southern bluefin tuna	8240	Scombriformes	Scombridae	Pelagiaria	False	False	False	marine	temperate	piscivore
+yellowfin_tuna	Thunnus albacares	Yellowfin tuna	8236	Scombriformes	Scombridae	Pelagiaria	False	False	False	marine_brackish	tropical	piscivore
+banded_archerfish	Toxotes jaculatrix	Banded archerfish	175066	Perciformes	Toxotidae	Carangaria	False	False	False	freshwater_brackish	tropical	omnivore
+barramundi_perch	Lates calcarifer	Barramundi	8187	Carangiformes	Latidae	Carangaria	False	False	False	catadromous	tropical	carnivore
+blue_tilapia	Oreochromis aureus	Blue tilapia	47969	Cichliformes	Cichlidae	Ovalentaria	False	False	False	freshwater_brackish	tropical	planktivore
+boesemans_rainbowfish	Melanotaenia boesemani	Boeseman's rainbowfish	309034	Atheriniformes	Melanotaeniidae	Ovalentaria	False	False	False	freshwater	tropical	omnivore
+brown_marbled_grouper	Epinephelus fuscoguttatus	Brown-marbled grouper	215347	Perciformes	Epinephelidae	Eupercaria	False	False	False	marine	tropical	carnivore
+chinese_sucker	Myxocyprinus asiaticus	Chinese sucker	70543	Cypriniformes	Catostomidae	Otomorpha-Cypriniformes	False	True	False	freshwater	subtropical	omnivore
+common_dab	Limanda limanda	Common dab	99711	Pleuronectiformes	Pleuronectidae	Carangaria-Pleuronectiformes	False	False	False	marine	temperate	carnivore
+copperband_butterflyfish	Chelmon rostratus	Copperband butterflyfish	1170565	Perciformes	Chaetodontidae	Eupercaria	False	False	False	marine_brackish	tropical	carnivore
+cuckoo_wrasse	Labrus mixtus	Cuckoo wrasse	30790	Labriformes	Labridae	Eupercaria	False	False	False	marine	subtropical	carnivore
+european_flounder	Platichthys flesus	European flounder	8259	Pleuronectiformes	Pleuronectidae	Carangaria-Pleuronectiformes	False	False	False	catadromous	temperate	carnivore
+giant_grouper	Epinephelus lanceolatus	Giant grouper	310571	Perciformes	Epinephelidae	Eupercaria	False	False	False	marine_brackish	tropical	carnivore
+mexican_tetra	Astyanax mexicanus	Mexican tetra	7994	Characiformes	Characidae	Otomorpha-Characiformes	False	False	False	freshwater	subtropical	carnivore
+northern_pike	Esox lucius	Northern pike	8010	Esociformes	Esocidae	Protacanthopterygii	False	False	False	freshwater_brackish	subtropical	piscivore
+pacific_halibut	Hippoglossus stenolepis	Pacific halibut	52254	Pleuronectiformes	Pleuronectidae	Carangaria-Pleuronectiformes	False	False	False	marine	temperate	carnivore
+rainbow_trout	Oncorhynchus mykiss	Rainbow trout	8022	Salmoniformes	Salmonidae	Protacanthopterygii	True	False	False	anadromous	subtropical	carnivore
+red_bellied_piranha	Pygocentrus nattereri	Red-bellied piranha	42514	Characiformes	Serrasalmidae	Otomorpha-Characiformes	False	False	False	freshwater	subtropical	carnivore
+yellowfin_seabream	Acanthopagrus latus	Yellowfin seabream	8177	Perciformes	Sparidae	Eupercaria	False	False	False	marine_brackish	subtropical	omnivore
+spotted_gar	Lepisosteus oculatus	Spotted gar	7918	Lepisosteiformes	Lepisosteidae	Holostei-Outgroup	False	False	True	freshwater_brackish	subtropical	piscivore
+goldfish	Carassius auratus	Goldfish	7957	Cypriniformes	Cyprinidae	Otomorpha-Cypriniformes	False	True	False	freshwater	temperate	omnivore
+crucian_carp	Carassius carassius	Crucian carp	7959	Cypriniformes	Cyprinidae	Otomorpha-Cypriniformes	False	True	False	freshwater	temperate	omnivore
+atlantic_salmon	Salmo salar	Atlantic salmon	8030	Salmoniformes	Salmonidae	Protacanthopterygii	True	False	False	anadromous	temperate	carnivore
+barbus_barbus	Barbus barbus	Barbel	40830	Cypriniformes	Cyprinidae	Otomorpha-Cypriniformes	False	True	False	freshwater	temperate	omnivore

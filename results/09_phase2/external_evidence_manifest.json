@@ -1,0 +1,5 @@
+{
+  "offline_files": [],
+  "reason": "No frozen experimental GOA evidence table with EXP/IDA/IPI/IMP/IGI/IEP codes was found under Phase 1 data. DIAMOND/SwissProt hits that trained the teacher labels are not independent evidence. Dark calls stay unverified_prediction.",
+  "used_as_independent_evidence": false
+}

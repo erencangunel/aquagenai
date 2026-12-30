@@ -1,0 +1,65 @@
+model	subset	source	record	n_proteins	n_calls	broad_call_fraction	rank	go_id	name	namespace	n	depth	ic
+P2_semantic_CL	all_go_called	P1	summary	513434.0	1185323.0	0.22939738788499							
+P2_semantic_CL	all_go_called	P1	top				1.0	GO:0003824	catalytic activity	molecular_function	212947.0	1.0	1.2392793303859722
+P2_semantic_CL	all_go_called	P1	top				2.0	GO:0016787	hydrolase activity	molecular_function	74872.0	2.0	2.1918296972470883
+P2_semantic_CL	all_go_called	P1	top				3.0	GO:0016740	transferase activity	molecular_function	74603.0	2.0	2.1545212516105
+P2_semantic_CL	all_go_called	P1	top				4.0	GO:0140096	catalytic activity, acting on a protein	molecular_function	72366.0	2.0	2.207711525207076
+P2_semantic_CL	all_go_called	P1	top				5.0	GO:0060089	molecular transducer activity	molecular_function	58963.0	1.0	2.6269829171651433
+P2_semantic_CL	all_go_called	P1	top				6.0	GO:0003677	DNA binding	molecular_function	58018.0	3.0	2.6632616052357947
+P2_semantic_CL	all_go_called	P1	top				7.0	GO:0006355	regulation of DNA-templated transcription	biological_process	55092.0	8.0	2.6085212981395376
+P2_semantic_CL	all_go_called	P1	top				8.0	GO:0005215	transporter activity	molecular_function	39731.0	1.0	2.7836660972299896
+P2_semantic_CL	all_go_called	P1	top				9.0	GO:0098772	molecular function regulator activity	molecular_function	36185.0	1.0	3.0748589151628827
+P2_semantic_CL	all_go_called	P1	top				10.0	GO:0055085	transmembrane transport	biological_process	34850.0	2.0	2.9627493835398355
+P2_semantic_CL	all_go_called	P1	top				11.0	GO:0043226	organelle	cellular_component	32594.0	2.0	2.082442817959038
+P2_semantic_CL	all_go_called	P1	top				12.0	GO:0140110	transcription regulator activity	molecular_function	31667.0	1.0	3.0257379295499502
+P2_semantic_CL	all_go_called	P1	top				13.0	GO:0007155	cell adhesion	biological_process	24352.0	2.0	4.023887263302399
+P2_semantic_CL	all_go_called	P1	top				14.0	GO:0016491	oxidoreductase activity	molecular_function	23595.0	2.0	3.4414768673122365
+P2_semantic_CL	all_go_called	P1	top				15.0	GO:0005576	extracellular region	cellular_component	23083.0	2.0	3.6181769790339358
+P2_semantic_CL	all_go_called	P2	summary	529736.0	1131128.0	0.23364464499154827							
+P2_semantic_CL	all_go_called	P2	top				1.0	GO:0003824	catalytic activity	molecular_function	208622.0	1.0	1.2392793303859722
+P2_semantic_CL	all_go_called	P2	top				2.0	GO:0016740	transferase activity	molecular_function	78366.0	2.0	2.1545212516105
+P2_semantic_CL	all_go_called	P2	top				3.0	GO:0016787	hydrolase activity	molecular_function	75942.0	2.0	2.1918296972470883
+P2_semantic_CL	all_go_called	P2	top				4.0	GO:0140096	catalytic activity, acting on a protein	molecular_function	71084.0	2.0	2.207711525207076
+P2_semantic_CL	all_go_called	P2	top				5.0	GO:0003677	DNA binding	molecular_function	62297.0	3.0	2.6632616052357947
+P2_semantic_CL	all_go_called	P2	top				6.0	GO:0060089	molecular transducer activity	molecular_function	55660.0	1.0	2.6269829171651433
+P2_semantic_CL	all_go_called	P2	top				7.0	GO:0006355	regulation of DNA-templated transcription	biological_process	50676.0	8.0	2.6085212981395376
+P2_semantic_CL	all_go_called	P2	top				8.0	GO:0005215	transporter activity	molecular_function	40833.0	1.0	2.7836660972299896
+P2_semantic_CL	all_go_called	P2	top				9.0	GO:0098772	molecular function regulator activity	molecular_function	34322.0	1.0	3.0748589151628827
+P2_semantic_CL	all_go_called	P2	top				10.0	GO:0055085	transmembrane transport	biological_process	33735.0	2.0	2.9627493835398355
+P2_semantic_CL	all_go_called	P2	top				11.0	GO:0140110	transcription regulator activity	molecular_function	30570.0	1.0	3.0257379295499502
+P2_semantic_CL	all_go_called	P2	top				12.0	GO:0007155	cell adhesion	biological_process	23931.0	2.0	4.023887263302399
+P2_semantic_CL	all_go_called	P2	top				13.0	GO:0005576	extracellular region	cellular_component	21799.0	2.0	3.6181769790339358
+P2_semantic_CL	all_go_called	P2	top				14.0	GO:0016491	oxidoreductase activity	molecular_function	21675.0	2.0	3.4414768673122365
+P2_semantic_CL	all_go_called	P2	top				15.0	GO:0003723	RNA binding	molecular_function	20028.0	3.0	3.2500751221539486
+P2_semantic_CL	intersection_both_go	P1	summary	485272.0	1147886.0	0.22568791674434568							
+P2_semantic_CL	intersection_both_go	P1	top				1.0	GO:0003824	catalytic activity	molecular_function	203929.0	1.0	1.2392793303859722
+P2_semantic_CL	intersection_both_go	P1	top				2.0	GO:0016787	hydrolase activity	molecular_function	73994.0	2.0	2.1918296972470883
+P2_semantic_CL	intersection_both_go	P1	top				3.0	GO:0016740	transferase activity	molecular_function	73844.0	2.0	2.1545212516105
+P2_semantic_CL	intersection_both_go	P1	top				4.0	GO:0140096	catalytic activity, acting on a protein	molecular_function	71497.0	2.0	2.207711525207076
+P2_semantic_CL	intersection_both_go	P1	top				5.0	GO:0003677	DNA binding	molecular_function	56783.0	3.0	2.6632616052357947
+P2_semantic_CL	intersection_both_go	P1	top				6.0	GO:0060089	molecular transducer activity	molecular_function	55135.0	1.0	2.6269829171651433
+P2_semantic_CL	intersection_both_go	P1	top				7.0	GO:0006355	regulation of DNA-templated transcription	biological_process	53301.0	8.0	2.6085212981395376
+P2_semantic_CL	intersection_both_go	P1	top				8.0	GO:0005215	transporter activity	molecular_function	38799.0	1.0	2.7836660972299896
+P2_semantic_CL	intersection_both_go	P1	top				9.0	GO:0055085	transmembrane transport	biological_process	34273.0	2.0	2.9627493835398355
+P2_semantic_CL	intersection_both_go	P1	top				10.0	GO:0098772	molecular function regulator activity	molecular_function	34103.0	1.0	3.0748589151628827
+P2_semantic_CL	intersection_both_go	P1	top				11.0	GO:0140110	transcription regulator activity	molecular_function	31367.0	1.0	3.0257379295499502
+P2_semantic_CL	intersection_both_go	P1	top				12.0	GO:0043226	organelle	cellular_component	31153.0	2.0	2.082442817959038
+P2_semantic_CL	intersection_both_go	P1	top				13.0	GO:0016491	oxidoreductase activity	molecular_function	23368.0	2.0	3.4414768673122365
+P2_semantic_CL	intersection_both_go	P1	top				14.0	GO:0007155	cell adhesion	biological_process	22871.0	2.0	4.023887263302399
+P2_semantic_CL	intersection_both_go	P1	top				15.0	GO:0005576	extracellular region	cellular_component	22152.0	2.0	3.6181769790339358
+P2_semantic_CL	intersection_both_go	P2	summary	485272.0	1075086.0	0.23276370448503655							
+P2_semantic_CL	intersection_both_go	P2	top				1.0	GO:0003824	catalytic activity	molecular_function	198670.0	1.0	1.2392793303859722
+P2_semantic_CL	intersection_both_go	P2	top				2.0	GO:0016740	transferase activity	molecular_function	76448.0	2.0	2.1545212516105
+P2_semantic_CL	intersection_both_go	P2	top				3.0	GO:0016787	hydrolase activity	molecular_function	74243.0	2.0	2.1918296972470883
+P2_semantic_CL	intersection_both_go	P2	top				4.0	GO:0140096	catalytic activity, acting on a protein	molecular_function	69887.0	2.0	2.207711525207076
+P2_semantic_CL	intersection_both_go	P2	top				5.0	GO:0003677	DNA binding	molecular_function	58091.0	3.0	2.6632616052357947
+P2_semantic_CL	intersection_both_go	P2	top				6.0	GO:0060089	molecular transducer activity	molecular_function	51571.0	1.0	2.6269829171651433
+P2_semantic_CL	intersection_both_go	P2	top				7.0	GO:0006355	regulation of DNA-templated transcription	biological_process	48100.0	8.0	2.6085212981395376
+P2_semantic_CL	intersection_both_go	P2	top				8.0	GO:0005215	transporter activity	molecular_function	39191.0	1.0	2.7836660972299896
+P2_semantic_CL	intersection_both_go	P2	top				9.0	GO:0055085	transmembrane transport	biological_process	33062.0	2.0	2.9627493835398355
+P2_semantic_CL	intersection_both_go	P2	top				10.0	GO:0098772	molecular function regulator activity	molecular_function	32021.0	1.0	3.0748589151628827
+P2_semantic_CL	intersection_both_go	P2	top				11.0	GO:0140110	transcription regulator activity	molecular_function	30143.0	1.0	3.0257379295499502
+P2_semantic_CL	intersection_both_go	P2	top				12.0	GO:0016491	oxidoreductase activity	molecular_function	21420.0	2.0	3.4414768673122365
+P2_semantic_CL	intersection_both_go	P2	top				13.0	GO:0007155	cell adhesion	biological_process	20960.0	2.0	4.023887263302399
+P2_semantic_CL	intersection_both_go	P2	top				14.0	GO:0005576	extracellular region	cellular_component	20284.0	2.0	3.6181769790339358
+P2_semantic_CL	intersection_both_go	P2	top				15.0	GO:0003723	RNA binding	molecular_function	18939.0	3.0	3.2500751221539486

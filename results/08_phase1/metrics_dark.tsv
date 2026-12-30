@@ -1,0 +1,60 @@
+record_type	scope	tier	species	n_proteins	n_called_go	n_called_pfam	n_called_either	coverage_either	term	term_name	n_proteins_with_term	rank
+coverage	all	all	all	7852	4832	1290	5123	0.6524452368823229			0	0
+coverage	tier	A_rescuable	all	2666	1679	547	1803	0.6762940735183796			0	0
+coverage	tier	B2_dark_clade	all	2237	1184	310	1281	0.5726419311578006			0	0
+coverage	tier	B_lineage_restricted	all	682	358	106	386	0.5659824046920822			0	0
+coverage	tier	C_unassigned	all	2267	1611	327	1653	0.7291574768416409			0	0
+coverage	species	all	atlantic_bluefin_tuna	271	145	42	155	0.5719557195571956			0	0
+coverage	species	all	atlantic_salmon	561	358	85	373	0.6648841354723708			0	0
+coverage	species	all	banded_archerfish	120	75	21	79	0.6583333333333333			0	0
+coverage	species	all	barbus_barbus	403	256	64	272	0.674937965260546			0	0
+coverage	species	all	barramundi_perch	243	108	44	131	0.5390946502057613			0	0
+coverage	species	all	blue_tilapia	371	230	58	247	0.6657681940700808			0	0
+coverage	species	all	boesemans_rainbowfish	298	204	53	212	0.7114093959731543			0	0
+coverage	species	all	brown_marbled_grouper	302	216	68	223	0.7384105960264901			0	0
+coverage	species	all	chinese_sucker	340	240	53	251	0.7382352941176471			0	0
+coverage	species	all	common_dab	79	54	13	55	0.6962025316455697			0	0
+coverage	species	all	copperband_butterflyfish	80	50	19	53	0.6625			0	0
+coverage	species	all	crucian_carp	326	197	69	209	0.6411042944785276			0	0
+coverage	species	all	cuckoo_wrasse	162	90	23	97	0.5987654320987654			0	0
+coverage	species	all	european_flounder	160	87	21	94	0.5875			0	0
+coverage	species	all	giant_grouper	350	223	50	231	0.66			0	0
+coverage	species	all	goldfish	557	345	102	368	0.6606822262118492			0	0
+coverage	species	all	mexican_tetra	497	282	70	299	0.6016096579476862			0	0
+coverage	species	all	northern_pike	429	276	53	291	0.6783216783216783			0	0
+coverage	species	all	pacific_halibut	141	77	12	80	0.5673758865248227			0	0
+coverage	species	all	rainbow_trout	1003	659	194	702	0.6999002991026919			0	0
+coverage	species	all	red_bellied_piranha	296	173	50	181	0.6114864864864865			0	0
+coverage	species	all	southern_bluefin_tuna	311	179	43	191	0.6141479099678456			0	0
+coverage	species	all	yellowfin_seabream	271	151	38	159	0.5867158671586716			0	0
+coverage	species	all	yellowfin_tuna	281	157	45	170	0.604982206405694			0	0
+top_go	all	all	all	7852	0	0	0		GO:0003824	GO:0003824	2298	1
+top_go	all	all	all	7852	0	0	0		GO:0060089	GO:0060089	1320	2
+top_go	all	all	all	7852	0	0	0		GO:0098772	GO:0098772	663	3
+top_go	all	all	all	7852	0	0	0		GO:0016787	GO:0016787	652	4
+top_go	all	all	all	7852	0	0	0		GO:0048018	GO:0048018	596	5
+top_go	all	all	all	7852	0	0	0		GO:0016740	GO:0016740	467	6
+top_go	all	all	all	7852	0	0	0		GO:0005576	GO:0005576	462	7
+top_go	all	all	all	7852	0	0	0		GO:0140096	GO:0140096	447	8
+top_go	all	all	all	7852	0	0	0		GO:0003677	GO:0003677	280	9
+top_go	all	all	all	7852	0	0	0		GO:0006355	GO:0006355	279	10
+top_go	all	all	all	7852	0	0	0		GO:0007155	GO:0007155	192	11
+top_go	all	all	all	7852	0	0	0		GO:0016491	GO:0016491	142	12
+top_go	all	all	all	7852	0	0	0		GO:0005215	GO:0005215	140	13
+top_go	all	all	all	7852	0	0	0		GO:0005198	GO:0005198	131	14
+top_go	all	all	all	7852	0	0	0		GO:0055085	GO:0055085	107	15
+top_pfam	all	all	all	7852	0	0	0		PF00100	Zona_pellucida	151	1
+top_pfam	all	all	all	7852	0	0	0		PF00096	zf-C2H2	135	2
+top_pfam	all	all	all	7852	0	0	0		PF00001	7tm_1	124	3
+top_pfam	all	all	all	7852	0	0	0		PF00059	Lectin_C	59	4
+top_pfam	all	all	all	7852	0	0	0		PF05461	ApoL	58	5
+top_pfam	all	all	all	7852	0	0	0		PF00048	IL8	47	6
+top_pfam	all	all	all	7852	0	0	0		PF00211	Guanylate_cyc	46	7
+top_pfam	all	all	all	7852	0	0	0		PF00002	7tm_2	38	8
+top_pfam	all	all	all	7852	0	0	0		PF00564	PB1	38	9
+top_pfam	all	all	all	7852	0	0	0		PF03133	TTL	31	10
+top_pfam	all	all	all	7852	0	0	0		PF01825	GPS	30	11
+top_pfam	all	all	all	7852	0	0	0		PF13853	7tm_4	27	12
+top_pfam	all	all	all	7852	0	0	0		PF05699	Dimer_Tnp_hAT	26	13
+top_pfam	all	all	all	7852	0	0	0		PF07686	V-set	26	14
+top_pfam	all	all	all	7852	0	0	0		PF00030	Crystall	25	15

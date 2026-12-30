@@ -1,0 +1,37 @@
+{
+  "checkpoint": "${PHASE2_ROOT}/work/models/P2_semantic_CL/seed_42/lambda_0.1/best.pt",
+  "checkpoint_sha256": "504bb319e74158c05090800988cd9a603ed311f151be5eba0630bc20252c4e8b",
+  "criterion": {
+    "metric": "val_go_micro_auprc",
+    "near_tie_delta": 0.0001,
+    "tie_break": "val_go_macro_auprc"
+  },
+  "lambda": 0.1,
+  "lock_sha256": "92d868d98f8b0bd2142ed5f0d89b63663c532bdd8d73de091d204cec2e95e3eb",
+  "model": "P2_semantic_CL",
+  "note": "Phase 1 test was already seen in the previous project. This lock is validation-only and the later test comparison is a retrospective shared benchmark.",
+  "plateau_monitor": "val_bce",
+  "seed": 42,
+  "test_was_read": false,
+  "threshold_hashes": {
+    "P2_random_CL": {
+      "checkpoint_sha256": "dbee1716320398444baa84fe75099e0c1c53127631158c39aea64dc587ffea52",
+      "thresholds_sha256": "3839e8073fe4c5f24b7b8035fcbc2ad21eaef935b4e803d5c1b119d905e1bd5b"
+    },
+    "P2_semantic_BCE": {
+      "checkpoint_sha256": "a317aaffe64fdc352bebcb1084bd99050f0f54336fc22e4a8f63d063c02f0952",
+      "thresholds_sha256": "6c8e28f9786790622e146218955f6276f4ae839ca1f4a5edb872cb2fd350c7cb"
+    },
+    "P2_semantic_CL": {
+      "checkpoint_sha256": "504bb319e74158c05090800988cd9a603ed311f151be5eba0630bc20252c4e8b",
+      "thresholds_sha256": "8b6fcf88aa27d497fce0f79ccd943c5bf308112d2d862c7fd13485a0da504221"
+    },
+    "P2_shuffled_CL": {
+      "checkpoint_sha256": "9e1af711203837a00468e5b5cbeb3e3c24dd6cab72dd306aa2bc348ab3bde7b1",
+      "thresholds_sha256": "0766095d9e16babd15a4a60981e58378b043ab9dda2f97cfee9a7aa51b19cb12"
+    }
+  },
+  "thresholds_locked_before_test": true,
+  "val_macro": 0.4656100462219419,
+  "val_micro": 0.7582642996266197
+}

@@ -1,0 +1,55 @@
+# AQUAGENAI — copy to config.yaml and edit. Every value here was a hardcoded path,
+# account code or queue name in the original cluster code.
+#
+# Shell scripts read these through scripts/part1_comparative/config.sh, which exports them
+# as environment variables of the same name in upper case.
+
+paths:
+  # Repository checkout on the cluster. Results are written under results/ inside it.
+  work_root:    /path/to/aquagenai            # -> ${AQUAGENAI_WORK_ROOT}
+  # Genomes and databases. Large; usually on a project or scratch filesystem.
+  data_root:    /path/to/aquagenai_data       # -> ${AQUAGENAI_DATA_ROOT}
+  genomes_dir:  /path/to/aquagenai_data/genomes
+  resources:    /path/to/aquagenai_data/databases
+  scratch:      /path/to/scratch              # -> ${SCRATCH_ROOT}
+  # Part 2 trees. Phase 2 reads Phase 1 and writes only under its own tree.
+  phase1_root:  scripts/part2_deep_learning/phase1_esm2        # -> ${PHASE1_ROOT}
+  phase2_root:  scripts/part2_deep_learning/phase2_contrastive # -> ${PHASE2_ROOT}
+
+slurm:
+  account:           YOUR_SLURM_ACCOUNT       # replaces --account=... in every job script
+  partition_cpu:     YOUR_CPU_PARTITION       # Part 1 and the CPU prep job
+  partition_gpu:     YOUR_GPU_PARTITION       # Part 2, one GPU per job
+  qos:               YOUR_CPU_QOS             # standard CPU QoS
+  qos_debug:         YOUR_CPU_QOS_DEBUG       # short CPU QoS
+  qos_gpu:           YOUR_GPU_QOS             # standard GPU QoS
+  qos_gpu_debug:     YOUR_GPU_QOS_DEBUG       # short GPU QoS
+  # The job scripts carry these as literal placeholders in their #SBATCH headers, because
+  # SBATCH directives are not shell-expanded. Either run the one-line sed in the README,
+  # or export SBATCH_ACCOUNT / SBATCH_PARTITION / SBATCH_QOS before sbatch, which SLURM honours.
+
+software:
+  conda_profile: /path/to/conda/etc/profile.d/conda.sh   # -> ${CONDA_PROFILE}
+  bio_env:       aquagenai-bio                           # -> ${BIO_ENV}, name or absolute prefix
+  ml_env:        aquagenai-ml                            # -> ${ML_ENV}
+  gpu_env:       /path/to/venv/env_gpu                   # -> ${GPU_ENV}, Part 2 venv prefix
+  module_eggnog: eggnog-mapper/2.1.12                    # module load name, or empty if conda
+
+databases:
+  pfam:           ${AQUAGENAI_DATA_ROOT}/pfam/Pfam-A.hmm
+  pfam2go:        ${AQUAGENAI_DATA_ROOT}/pfam/pfam2go.txt
+  swissprot_dmnd: ${AQUAGENAI_DATA_ROOT}/uniprot/swissprot.dmnd
+  gene2go:        ${AQUAGENAI_DATA_ROOT}/ncbi/gene2go.gz
+  goa_uniprot:    ${AQUAGENAI_DATA_ROOT}/uniprot/goa_uniprot_all.gaf.gz
+  go_obo:         ${AQUAGENAI_DATA_ROOT}/go/go-basic.obo
+  busco_lineage:  ${AQUAGENAI_DATA_ROOT}/busco/lineages/actinopterygii_odb12
+  interpro_home:  ${AQUAGENAI_DATA_ROOT}/interproscan/interproscan-5.68-100.0
+  # Shared installation on the original cluster; point at your own copy or a module path.
+  eggnog_data:    /path/to/eggnog/DB                     # -> ${EGGNOG_DATA_DIR}
+  hf_cache:       ${AQUAGENAI_DATA_ROOT}/models/huggingface
+
+pipeline:
+  chunk_size:   500                  # proteins per chunk for the array jobs
+  esm2_model:   esm2_t33_650M_UR50D
+  esm2_max_len: 1022
+  species_file: ${AQUAGENAI_WORK_ROOT}/species.txt

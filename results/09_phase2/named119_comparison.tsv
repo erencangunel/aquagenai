@@ -1,0 +1,120 @@
+protein_id	hog	product	p1_top3	p2_top3	p2_scores	validation_status
+XP_036949373.1	N0.HOG0015619	cytochrome c1-like	GO:0003824|catalytic activity			unverified_prediction
+XP_039470611.1	N0.HOG0018089	microtubule-associated tumor suppressor 1 homolog				unverified_prediction
+XP_044204775.1	N0.HOG0018714	nucleoporin alm1-like				unverified_prediction
+XP_049430302.1	N0.HOG0019125	E3 ubiquitin-protein ligase RNF12-B-like	GO:0003824|catalytic activity;GO:0016787|hydrolase activity;GO:0055086|nucleobase-containing small molecule metabolic process	GO:0003824|catalytic activity;GO:1901135|carbohydrate derivative metabolic process;GO:0055086|nucleobase-containing small molecule metabolic process	0.690048;0.664210;0.987828	unverified_prediction
+XP_049432654.1	N0.HOG0019503	basic salivary proline-rich protein 3-like	GO:0005198|structural molecule activity;GO:0005840|ribosome			unverified_prediction
+XP_040905998.1	N0.HOG0019560	lateral signaling target protein 2 homolog				unverified_prediction
+XP_036944363.1	N0.HOG0019722	putative GPI-anchored protein pfl2 isoform X1		GO:0060089|molecular transducer activity	0.548481	unverified_prediction
+XP_026144353.1	N0.HOG0019816	protein PRRC2C-like	GO:0003824|catalytic activity	GO:0003723|RNA binding	0.783256	unverified_prediction
+XP_018543503.2	N0.HOG0019859	mucin-2	GO:0003824|catalytic activity	GO:0003824|catalytic activity	0.801245	unverified_prediction
+XP_049425171.1	N0.HOG0020060	serine-aspartate repeat-containing protein F-like	GO:0003824|catalytic activity;GO:0016787|hydrolase activity;GO:0060089|molecular transducer activity	GO:0003824|catalytic activity;GO:0007155|cell adhesion	0.457998;0.350359	unverified_prediction
+XP_044226036.1	N0.HOG0020082	golgin subfamily A member 6-like protein 22				unverified_prediction
+XP_007244148.3	N0.HOG0020197	neuromodulin				unverified_prediction
+XP_018520494.1	N0.HOG0020404	proline-, glutamic acid- and leucine-rich protein 1	GO:0003824|catalytic activity	GO:0098772|molecular function regulator activity	0.484066	unverified_prediction
+XP_044224725.1	N0.HOG0020409	trichohyalin-like isoform X1				unverified_prediction
+XP_036947762.1	N0.HOG0020417	bromodomain-containing protein DDB_G0280777-like isoform X1	GO:0003824|catalytic activity			unverified_prediction
+XP_044227065.1	N0.HOG0020429	histone-lysine N-methyltransferase 2B-like		GO:0003677|DNA binding	0.407673	unverified_prediction
+XP_044190720.1	N0.HOG0020431	clumping factor A-like	GO:0005576|extracellular region	GO:0005576|extracellular region;GO:0007155|cell adhesion	0.967389;0.264305	unverified_prediction
+XP_037403009.1	N0.HOG0020446	trichohyalin		GO:0003824|catalytic activity	0.956127	unverified_prediction
+XP_034146334.1	N0.HOG0020456	reticulocyte-binding protein 2 homolog a-like	GO:0060089|molecular transducer activity			unverified_prediction
+XP_036948585.1	N0.HOG0020603	wiskott-Aldrich syndrome protein homolog	GO:0098772|molecular function regulator activity;GO:0048018|receptor ligand activity			unverified_prediction
+XP_036955034.1	N0.HOG0020653	structural maintenance of chromosomes protein 3 homolog		GO:0008092|cytoskeletal protein binding	0.849356	unverified_prediction
+XP_018527318.2	N0.HOG0020873	trichohyalin				unverified_prediction
+XP_060893234.1	N0.HOG0020929	mucin-2-like	GO:0005576|extracellular region;GO:0007155|cell adhesion	GO:0005576|extracellular region	0.824366	unverified_prediction
+XP_060887894.1	N0.HOG0020932	mucin-2-like				unverified_prediction
+XP_044224262.1	N0.HOG0020951	zyxin-like		GO:0003824|catalytic activity;GO:0016740|transferase activity	0.858191;0.712989	unverified_prediction
+XP_021443265.1	N0.HOG0020974	mediator of RNA polymerase II transcription subunit 19a	GO:0003824|catalytic activity			unverified_prediction
+XP_021440208.2	N0.HOG0021234	trichohyalin-like		GO:0003824|catalytic activity;GO:0016740|transferase activity	0.769696;0.700031	unverified_prediction
+XP_067453661.1	N0.HOG0021271	proteoglycan 4-like	GO:0003824|catalytic activity			unverified_prediction
+XP_067454244.1	N0.HOG0021272	golgin subfamily A member 6-like protein 22		GO:0008092|cytoskeletal protein binding	0.549416	unverified_prediction
+XP_040892418.1	N0.HOG0021382	anther-specific proline-rich protein APG-like isoform X1	GO:0003824|catalytic activity	GO:0003824|catalytic activity	0.634215	unverified_prediction
+XP_040896029.1	N0.HOG0021384	mucin-2-like isoform X1	GO:0060089|molecular transducer activity	GO:0003824|catalytic activity	0.419541	unverified_prediction
+XP_050923002.1	N0.HOG0021507	myosin heavy chain, muscle isoform X1				unverified_prediction
+XP_026094155.1	N0.HOG0021557	fibrous sheath CABYR-binding protein-like	GO:0003824|catalytic activity;GO:0140110|transcription regulator activity			unverified_prediction
+XP_026075446.1	N0.HOG0021565	apomucin-like isoform X1	GO:0003824|catalytic activity	GO:0003824|catalytic activity	0.304776	unverified_prediction
+XP_067433152.1	N0.HOG0021612	trichohyalin-like	GO:0060089|molecular transducer activity			unverified_prediction
+XP_042277170.1	N0.HOG0021619	chitinase-like protein PB1E7.04c	GO:0005198|structural molecule activity	GO:0003824|catalytic activity	0.952022	unverified_prediction
+XP_067454957.1	N0.HOG0021632	adipogenesis regulatory factor-like	GO:0005215|transporter activity			unverified_prediction
+XP_026133396.1	N0.HOG0021874	proline-rich protein 36-like	GO:0003824|catalytic activity	GO:0003824|catalytic activity	0.626936	unverified_prediction
+XP_059399781.1	N0.HOG0021897	opioid growth factor receptor-like isoform X1	GO:0060089|molecular transducer activity;GO:0048018|receptor ligand activity	GO:0060089|molecular transducer activity	0.302227	unverified_prediction
+XP_026072686.1	N0.HOG0021907	BCL-6 corepressor-like protein 1				unverified_prediction
+XP_036974352.1	N0.HOG0021951	DNA-binding protein HU homolog				unverified_prediction
+XP_036953089.1	N0.HOG0021977	dentin sialophosphoprotein-like isoform X1	GO:0003824|catalytic activity;GO:0060089|molecular transducer activity;GO:0003677|DNA binding			unverified_prediction
+XP_041828576.1	N0.HOG0021982	putative protein TPRXL	GO:0006355|regulation of DNA-templated transcription;GO:0003677|DNA binding;GO:0140110|transcription regulator activity	GO:0006355|regulation of DNA-templated transcription	0.779344	unverified_prediction
+XP_067441858.1	N0.HOG0022124	SH3 and multiple ankyrin repeat domains protein 2-like	GO:0003824|catalytic activity;GO:0043226|organelle;GO:0005215|transporter activity	GO:0003824|catalytic activity;GO:0055085|transmembrane transport	0.288479;0.318614	unverified_prediction
+XP_018559157.1	N0.HOG0022130	early endosome antigen 1				unverified_prediction
+XP_018546651.1	N0.HOG0022141	interaptin				unverified_prediction
+XP_042290552.1	N0.HOG0022208	dystrobrevin binding protein 1b isoform X1				unverified_prediction
+XP_036809391.1	N0.HOG0022209	protein DEK isoform X1				unverified_prediction
+XP_034151505.1	N0.HOG0022218	GATA zinc finger domain-containing protein 14	GO:0060089|molecular transducer activity;GO:0048018|receptor ligand activity			unverified_prediction
+XP_021448040.2	N0.HOG0022222	fibrous sheath CABYR-binding protein isoform X1	GO:0003824|catalytic activity;GO:0140096|catalytic activity, acting on a protein;GO:0016491|oxidoreductase activity	GO:0003824|catalytic activity;GO:0140096|catalytic activity, acting on a protein;GO:0005215|transporter activity	0.992331;0.472323;0.148233	unverified_prediction
+XP_010889926.3	N0.HOG0022226	bromodomain-containing protein 4	GO:0003677|DNA binding	GO:0003824|catalytic activity;GO:0016740|transferase activity	0.473548;0.803757	unverified_prediction
+XP_034145027.1	N0.HOG0022275	dentin sialophosphoprotein	GO:0005576|extracellular region	GO:0003824|catalytic activity;GO:0005576|extracellular region	0.411951;0.668734	unverified_prediction
+XP_036808169.1	N0.HOG0022280	proline-rich extensin-like protein EPR1 isoform X1	GO:0003824|catalytic activity;GO:0016740|transferase activity;GO:0016787|hydrolase activity	GO:0003824|catalytic activity;GO:0060089|molecular transducer activity	0.801245;0.218537	unverified_prediction
+XP_036835195.1	N0.HOG0022290	zinc finger CCCH domain-containing protein 13-like		GO:0008092|cytoskeletal protein binding	0.639527	unverified_prediction
+XP_019909289.1	N0.HOG0022297	proteoglycan 4 isoform X1		GO:0003677|DNA binding	0.877628	unverified_prediction
+XP_026099493.1	N0.HOG0022338	LOW QUALITY PROTEIN: golgin subfamily B member 1-like	GO:0003824|catalytic activity			unverified_prediction
+XP_037396719.1	N0.HOG0022377	siaz-interacting nuclear protein	GO:0043226|organelle	GO:0043226|organelle	0.999645	unverified_prediction
+XP_018556794.1	N0.HOG0022466	proteoglycan 4-like		GO:0005856|cytoskeleton	0.732709	unverified_prediction
+XP_044200651.1	N0.HOG0022481	synaptonemal complex protein 1-like	GO:0007018|microtubule-based movement			unverified_prediction
+XP_062237587.1	N0.HOG0022611	centrosomal protein of 128 kDa-like				unverified_prediction
+XP_062245128.1	N0.HOG0022613	DNA ligase 1-like				unverified_prediction
+XP_042261499.1	N0.HOG0022693	vegetative cell wall protein gp1-like	GO:0003824|catalytic activity	GO:0003824|catalytic activity	0.801245	unverified_prediction
+XP_067426745.1	N0.HOG0022700	trichohyalin-like				unverified_prediction
+XP_042245456.1	N0.HOG0022706	transcription initiation factor TFIID subunit 11-like	GO:0003824|catalytic activity			unverified_prediction
+XP_042278406.1	N0.HOG0022713	kinesin-like protein KIN-7O isoform X1				unverified_prediction
+XP_067437004.1	N0.HOG0022721	golgin subfamily A member 6-like protein 25	GO:0003824|catalytic activity			unverified_prediction
+XP_067438215.1	N0.HOG0022730	dentin matrix acidic phosphoprotein 1-like	GO:0006355|regulation of DNA-templated transcription;GO:0003677|DNA binding	GO:0006355|regulation of DNA-templated transcription	0.668043	unverified_prediction
+XP_067439157.1	N0.HOG0022732	microtubule-associated protein 2-like				unverified_prediction
+XP_044202113.1	N0.HOG0022733	clusterin-associated protein 1-like				unverified_prediction
+XP_044224743.1	N0.HOG0022760	vicilin-like seed storage protein At2g18540				unverified_prediction
+XP_042287702.1	N0.HOG0022769	formin-like protein 5	GO:0005576|extracellular region	GO:0005576|extracellular region	0.511552	unverified_prediction
+NP_001182104.1	N0.HOG0022822	proline-rich protein 13				unverified_prediction
+XP_060917790.1	N0.HOG0022988	mitochondrial fission process protein 1 isoform X1	GO:0003824|catalytic activity;GO:0016787|hydrolase activity;GO:0140096|catalytic activity, acting on a protein	GO:0003824|catalytic activity;GO:0060089|molecular transducer activity	0.396898;0.165486	unverified_prediction
+XP_036812433.1	N0.HOG0023056	splicing factor, proline- and glutamine-rich-like	GO:0003824|catalytic activity	GO:0006355|regulation of DNA-templated transcription	0.639766	unverified_prediction
+XP_041819184.1	N0.HOG0023078	ENHANCER OF AG-4 protein 2				unverified_prediction
+XP_026108045.1	N0.HOG0023213	mucin-5AC-like	GO:0007155|cell adhesion	GO:0003824|catalytic activity	0.892145	unverified_prediction
+XP_049459048.1	N0.HOG0023349	GATA zinc finger domain-containing protein 14-like		GO:0007155|cell adhesion	0.161283	unverified_prediction
+XP_017541022.1	N0.HOG0023506	secretory calcium-binding phosphoprotein 9				unverified_prediction
+XP_062244686.1	N0.HOG0023545	salivary glue protein Sgs-3-like				unverified_prediction
+XP_026120631.1	N0.HOG0023571	histone-lysine N-methyltransferase SETD1B-like	GO:0003824|catalytic activity;GO:0043226|organelle;GO:0140096|catalytic activity, acting on a protein			unverified_prediction
+XP_037402300.1	N0.HOG0023645	axoneme-associated protein mst101(2)-like isoform X1	GO:0003824|catalytic activity			unverified_prediction
+XP_017567052.1	N0.HOG0023652	protein FAM133-like isoform X1		GO:0005215|transporter activity	0.152223	unverified_prediction
+XP_067435858.1	N0.HOG0023786	golgin subfamily A member 6-like protein 24	GO:0003824|catalytic activity			unverified_prediction
+XP_042258068.1	N0.HOG0023790	mucin-22-like	GO:0098772|molecular function regulator activity;GO:0005576|extracellular region	GO:0005576|extracellular region	0.558164	unverified_prediction
+XP_067437951.1	N0.HOG0023794	golgin subfamily A member 6-like protein 25				unverified_prediction
+XP_067442061.1	N0.HOG0023800	autotransporter adhesin BpaC-like	GO:0060089|molecular transducer activity			unverified_prediction
+XP_067444023.1	N0.HOG0023802	golgin subfamily A member 6-like protein 22				unverified_prediction
+XP_067458713.1	N0.HOG0023818	serine-aspartate repeat-containing protein C-like		GO:0003723|RNA binding	0.772458	unverified_prediction
+XP_044229446.1	N0.HOG0023832	protein starmaker-like	GO:0003824|catalytic activity;GO:0016787|hydrolase activity;GO:0140096|catalytic activity, acting on a protein			unverified_prediction
+NP_001233270.1	N0.HOG0023858	interleukin 4/13A precursor	GO:0098772|molecular function regulator activity;GO:0005576|extracellular region;GO:0048018|receptor ligand activity	GO:0005576|extracellular region;GO:0002376|immune system process	0.994527;0.734314	unverified_prediction
+XP_021471186.2	N0.HOG0024215	cilia- and flagella-associated protein 251 isoform X1	GO:0003824|catalytic activity;GO:0016740|transferase activity	GO:0003824|catalytic activity	0.294936	unverified_prediction
+XP_021470272.2	N0.HOG0024252	serine-rich adhesin for platelets	GO:0007155|cell adhesion	GO:0007155|cell adhesion	0.315677	unverified_prediction
+XP_040887449.1	N0.HOG0024323	salivary glue protein Sgs-3-like isoform X1	GO:0098772|molecular function regulator activity;GO:0005576|extracellular region;GO:0002376|immune system process	GO:0098772|molecular function regulator activity;GO:0005576|extracellular region;GO:0002376|immune system process	0.460704;0.558164;0.795820	unverified_prediction
+XP_040892013.1	N0.HOG0024326	eukaryotic translation initiation factor 3 subunit D-like				unverified_prediction
+XP_026137046.1	N0.HOG0024426	leucine-rich repeat extensin-like protein 5	GO:0003824|catalytic activity;GO:0016740|transferase activity;GO:0060089|molecular transducer activity	GO:0003824|catalytic activity;GO:0016740|transferase activity;GO:0060089|molecular transducer activity	0.582147;0.924400;0.113501	unverified_prediction
+XP_026111994.1	N0.HOG0024476	hornerin-like	GO:0005198|structural molecule activity			unverified_prediction
+XP_049425183.1	N0.HOG0024657	prestalk protein-like	GO:0098772|molecular function regulator activity;GO:0048018|receptor ligand activity			unverified_prediction
+XP_033488180.1	N0.HOG0024669	non-histone chromosomal protein HMG-like isoform X1	GO:0043226|organelle;GO:0005634|nucleus	GO:0003677|DNA binding	0.737431	unverified_prediction
+XP_049449053.1	N0.HOG0024696	period circadian protein-like	GO:0098772|molecular function regulator activity			unverified_prediction
+XP_049458537.1	N0.HOG0024711	protein starmaker isoform X1	GO:0005576|extracellular region;GO:0007155|cell adhesion	GO:0005576|extracellular region;GO:0007155|cell adhesion	0.950380;0.478461	unverified_prediction
+XP_026068540.1	N0.HOG0024745	mucin-5AC-like	GO:0005886|plasma membrane;GO:0048018|receptor ligand activity			unverified_prediction
+XP_026075860.1	N0.HOG0024749	mucin-6	GO:0007155|cell adhesion	GO:0003824|catalytic activity;GO:0016787|hydrolase activity;GO:0003677|DNA binding	0.349433;0.261771;0.547087	unverified_prediction
+XP_051559579.1	N0.HOG0024770	ameloblastin	GO:0003824|catalytic activity	GO:0003824|catalytic activity;GO:0140096|catalytic activity, acting on a protein	0.709734;0.380878	unverified_prediction
+XP_026113175.1	N0.HOG0024842	LOW QUALITY PROTEIN: trichohyalin-like	GO:0003824|catalytic activity;GO:0016787|hydrolase activity			unverified_prediction
+XP_026096795.1	N0.HOG0024844	hornerin isoform X1	GO:0003824|catalytic activity;GO:0016491|oxidoreductase activity			unverified_prediction
+XP_059366259.1	N0.HOG0024848	acidic leucine-rich nuclear phosphoprotein 32 family member B-like				unverified_prediction
+XP_026088462.1	N0.HOG0024868	protein transport protein SEC31-like		GO:0003824|catalytic activity;GO:0016740|transferase activity;GO:0140096|catalytic activity, acting on a protein	0.997791;0.874483;0.959706	unverified_prediction
+XP_026054878.1	N0.HOG0024886	ice-structuring glycoprotein-like	GO:0060089|molecular transducer activity	GO:0005886|plasma membrane;GO:0005576|extracellular region;GO:0007155|cell adhesion	0.879056;0.395910;0.178916	unverified_prediction
+XP_026091128.1	N0.HOG0024946	trichohyalin				unverified_prediction
+XP_047197244.1	N0.HOG0025080	chromatin modification-related protein eaf-1-like	GO:0003824|catalytic activity;GO:0098772|molecular function regulator activity;GO:0048018|receptor ligand activity			unverified_prediction
+XP_062265846.1	N0.HOG0025100	proteoglycan 4-like	GO:0060089|molecular transducer activity;GO:0098772|molecular function regulator activity;GO:0048018|receptor ligand activity			unverified_prediction
+XP_007260888.3	N0.HOG0025431	serine-aspartate repeat-containing protein C	GO:0003824|catalytic activity	GO:0003824|catalytic activity;GO:0016787|hydrolase activity;GO:0005576|extracellular region	0.833806;0.606343;0.449229	unverified_prediction
+XP_022530383.2	N0.HOG0025495	nuclear pore complex protein DDB_G0274915	GO:0098772|molecular function regulator activity;GO:0048018|receptor ligand activity;GO:0030312|external encapsulating structure			unverified_prediction
+XP_044198274.1	N0.HOG0025791	integumentary mucin A.1-like	GO:0048018|receptor ligand activity			unverified_prediction
+XP_042260258.1	N0.HOG0025798	putative ATP-dependent RNA helicase DHX57	GO:0006355|regulation of DNA-templated transcription	GO:0005198|structural molecule activity	0.590087	unverified_prediction
+XP_044201030.1	N0.HOG0025801	nuclear pore complex-interacting protein family member B4-like		GO:0060089|molecular transducer activity	0.197941	unverified_prediction
+XP_044202693.1	N0.HOG0025808	pectinesterase inhibitor 10-like isoform X1		GO:0003824|catalytic activity	0.427170	unverified_prediction
+XP_044214351.1	N0.HOG0025818	E3 ubiquitin-protein ligase RNF12-B-like	GO:0003824|catalytic activity;GO:0016740|transferase activity	GO:0003824|catalytic activity;GO:0016740|transferase activity	0.740841;0.615962	unverified_prediction
+XP_044226539.1	N0.HOG0025826	flocculation protein FLO11-like	GO:0060089|molecular transducer activity			unverified_prediction

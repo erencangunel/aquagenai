@@ -1,0 +1,66 @@
+model	scope	category	n	n_scope	net_p2_minus_p1	species	p1	p2	tier
+P2_semantic_CL	none	both_called	4962	9283.0	-191.0				
+P2_semantic_CL	none	p1_only	1403	9283.0	-191.0				
+P2_semantic_CL	none	p2_only	1212	9283.0	-191.0				
+P2_semantic_CL	none	neither	1706	9283.0	-191.0				
+P2_semantic_CL	none	species	308			atlantic_bluefin_tuna	181.0	185.0	
+P2_semantic_CL	none	species	656			atlantic_salmon	456.0	464.0	
+P2_semantic_CL	none	species	133			banded_archerfish	89.0	80.0	
+P2_semantic_CL	none	species	473			barbus_barbus	333.0	339.0	
+P2_semantic_CL	none	species	254			barramundi_perch	140.0	154.0	
+P2_semantic_CL	none	species	461			blue_tilapia	324.0	313.0	
+P2_semantic_CL	none	species	392			boesemans_rainbowfish	300.0	283.0	
+P2_semantic_CL	none	species	352			brown_marbled_grouper	267.0	245.0	
+P2_semantic_CL	none	species	409			chinese_sucker	311.0	284.0	
+P2_semantic_CL	none	species	97			common_dab	70.0	76.0	
+P2_semantic_CL	none	species	96			copperband_butterflyfish	67.0	68.0	
+P2_semantic_CL	none	species	459			crucian_carp	330.0	357.0	
+P2_semantic_CL	none	species	187			cuckoo_wrasse	121.0	122.0	
+P2_semantic_CL	none	species	182			european_flounder	111.0	118.0	
+P2_semantic_CL	none	species	417			giant_grouper	291.0	279.0	
+P2_semantic_CL	none	species	728			goldfish	529.0	528.0	
+P2_semantic_CL	none	species	600			mexican_tetra	390.0	382.0	
+P2_semantic_CL	none	species	484			northern_pike	336.0	277.0	
+P2_semantic_CL	none	species	154			pacific_halibut	91.0	98.0	
+P2_semantic_CL	none	species	1117			rainbow_trout	790.0	670.0	
+P2_semantic_CL	none	species	350			red_bellied_piranha	224.0	245.0	
+P2_semantic_CL	none	species	351			southern_bluefin_tuna	226.0	219.0	
+P2_semantic_CL	none	species	309			yellowfin_seabream	188.0	194.0	
+P2_semantic_CL	none	species	314			yellowfin_tuna	200.0	194.0	
+P2_semantic_CL	none	tier	1449				1253.0	1184.0	
+P2_semantic_CL	none	tier	2660				1803.0	1900.0	A_rescuable
+P2_semantic_CL	none	tier	2235				1279.0	1345.0	B2_dark_clade
+P2_semantic_CL	none	tier	682				386.0	404.0	B_lineage_restricted
+P2_semantic_CL	none	tier	2257				1644.0	1341.0	C_unassigned
+P2_semantic_CL	strict_dark	both_called	3860	7852.0	-127.0				
+P2_semantic_CL	strict_dark	p1_only	1263	7852.0	-127.0				
+P2_semantic_CL	strict_dark	p2_only	1136	7852.0	-127.0				
+P2_semantic_CL	strict_dark	neither	1593	7852.0	-127.0				
+P2_semantic_CL	strict_dark	species	271			atlantic_bluefin_tuna	155.0	158.0	
+P2_semantic_CL	strict_dark	species	561			atlantic_salmon	373.0	387.0	
+P2_semantic_CL	strict_dark	species	120			banded_archerfish	79.0	71.0	
+P2_semantic_CL	strict_dark	species	403			barbus_barbus	272.0	276.0	
+P2_semantic_CL	strict_dark	species	243			barramundi_perch	131.0	147.0	
+P2_semantic_CL	strict_dark	species	371			blue_tilapia	247.0	242.0	
+P2_semantic_CL	strict_dark	species	298			boesemans_rainbowfish	212.0	206.0	
+P2_semantic_CL	strict_dark	species	302			brown_marbled_grouper	223.0	201.0	
+P2_semantic_CL	strict_dark	species	340			chinese_sucker	251.0	227.0	
+P2_semantic_CL	strict_dark	species	79			common_dab	55.0	61.0	
+P2_semantic_CL	strict_dark	species	80			copperband_butterflyfish	53.0	54.0	
+P2_semantic_CL	strict_dark	species	326			crucian_carp	209.0	233.0	
+P2_semantic_CL	strict_dark	species	162			cuckoo_wrasse	97.0	99.0	
+P2_semantic_CL	strict_dark	species	160			european_flounder	94.0	97.0	
+P2_semantic_CL	strict_dark	species	350			giant_grouper	231.0	216.0	
+P2_semantic_CL	strict_dark	species	557			goldfish	368.0	379.0	
+P2_semantic_CL	strict_dark	species	497			mexican_tetra	299.0	291.0	
+P2_semantic_CL	strict_dark	species	429			northern_pike	291.0	231.0	
+P2_semantic_CL	strict_dark	species	141			pacific_halibut	80.0	88.0	
+P2_semantic_CL	strict_dark	species	1003			rainbow_trout	702.0	604.0	
+P2_semantic_CL	strict_dark	species	296			red_bellied_piranha	181.0	201.0	
+P2_semantic_CL	strict_dark	species	311			southern_bluefin_tuna	191.0	188.0	
+P2_semantic_CL	strict_dark	species	271			yellowfin_seabream	159.0	168.0	
+P2_semantic_CL	strict_dark	species	281			yellowfin_tuna	170.0	171.0	
+P2_semantic_CL	strict_dark	tier	2666				1803.0	1900.0	A_rescuable
+P2_semantic_CL	strict_dark	tier	2237				1281.0	1346.0	B2_dark_clade
+P2_semantic_CL	strict_dark	tier	682				386.0	404.0	B_lineage_restricted
+P2_semantic_CL	strict_dark	tier	2267				1653.0	1346.0	C_unassigned

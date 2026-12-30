@@ -1,0 +1,60 @@
+# data
+data/
+genomes/
+databases/
+resources/
+*.faa
+*.fa
+*.fna
+*.gff
+*.gff3
+*.gaf
+*.obo
+*.hmm
+*.dmnd
+
+# results and intermediates
+results/**/work/
+work/
+*.parquet
+*.npy
+*.npz
+*.h5
+protein_meta_table*.tsv*
+interpro_*.tsv*
+diamond_*.tsv*
+eggnog_*.tsv*
+*.tsv.gz
+!results/**/*.tsv.gz        # small curated result tables are tracked explicitly
+
+# model weights and embeddings
+*.pt
+*.pth
+*.ckpt
+models_frozen/
+work/emb/
+work/models/
+work/predictions/
+work/scores/
+work/cache/
+
+# logs and scheduler output
+logs/
+*.out
+*.err
+slurm-*.out
+benchmarks/
+
+# local config and caches
+config.yaml
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# os
+.DS_Store
+Thumbs.db

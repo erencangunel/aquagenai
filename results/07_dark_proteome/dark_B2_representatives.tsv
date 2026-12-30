@@ -1,0 +1,416 @@
+hog	species	protein_id	length	product	eggnog_description	eggnog_preferred_name	diamond_stitle	diamond_uniprot_name	diamond_description	interpro_descriptions	eggnog_desc
+N0.HOG0002798	northern_pike	XP_010869609.3	1659	uncharacterized protein LOC105011348							
+N0.HOG0014725	atlantic_salmon	XP_082811665.1	1599	uncharacterized protein LOC106612747							
+N0.HOG0015619	yellowfin_seabream	XP_036949373.1	175	cytochrome c1-like							
+N0.HOG0015714	rainbow_trout	XP_036837633.1	1117	uncharacterized protein LOC118965019							
+N0.HOG0017057	yellowfin_seabream	XP_036942965.1	4085	uncharacterized protein LOC119012874							
+N0.HOG0017481	atlantic_salmon	XP_014021651.1	208	uncharacterized protein LOC106582766							
+N0.HOG0017770	giant_grouper	XP_033474693.1	154	uncharacterized protein LOC117252111							
+N0.HOG0017914	rainbow_trout	XP_036830914.1	121	uncharacterized protein si:ch211-214p13.7 isoform X1							
+N0.HOG0017960	atlantic_salmon	XP_082816441.1	327	uncharacterized protein LOC145860061 isoform X1							
+N0.HOG0018029	giant_grouper	XP_033470444.1	190	uncharacterized protein LOC117249148 isoform X1							
+N0.HOG0018035	rainbow_trout	XP_036828521.1	218	uncharacterized protein LOC118936629							
+N0.HOG0018089	blue_tilapia	XP_039470611.1	495	microtubule-associated tumor suppressor 1 homolog							
+N0.HOG0018252	banded_archerfish	XP_040907984.1	233	uncharacterized protein si:dkeyp-69c1.9							
+N0.HOG0018670	giant_grouper	XP_078026603.1	691	uncharacterized protein LOC144464229 isoform X1							
+N0.HOG0018680	mexican_tetra	XP_022524822.1	112	uncharacterized protein si:ch211-221j21.3							
+N0.HOG0018714	yellowfin_tuna	XP_044204775.1	689	nucleoporin alm1-like							
+N0.HOG0018823	yellowfin_tuna	XP_044215212.1	283	uncharacterized protein LOC122987400							
+N0.HOG0018869	atlantic_salmon	XP_082834763.1	684	uncharacterized protein LOC123733254 isoform X1							
+N0.HOG0018883	barramundi_perch	XP_018523005.2	416	uncharacterized protein LOC108877447							
+N0.HOG0018893	boesemans_rainbowfish	XP_041844354.1	304	uncharacterized protein LOC121641987							
+N0.HOG0018923	northern_pike	XP_028975559.2	577	uncharacterized protein si:ch211-130h14.4 isoform X1							
+N0.HOG0019041	northern_pike	XP_034150383.1	505	uncharacterized protein LOC109616125							
+N0.HOG0019125	brown_marbled_grouper	XP_049430302.1	360	E3 ubiquitin-protein ligase RNF12-B-like							
+N0.HOG0019159	rainbow_trout	XP_036791928.1	507	uncharacterized protein LOC110536162 isoform X1							
+N0.HOG0019298	rainbow_trout	XP_036829879.1	2102	uncharacterized protein LOC110532439 isoform X1							
+N0.HOG0019503	brown_marbled_grouper	XP_049432654.1	388	basic salivary proline-rich protein 3-like							
+N0.HOG0019527	southern_bluefin_tuna	XP_042256969.1	1052	uncharacterized protein LOC121889230 isoform X1							
+N0.HOG0019540	northern_pike	XP_019907228.1	249	uncharacterized protein LOC105024951 isoform X1							
+N0.HOG0019551	yellowfin_tuna	XP_044221505.1	717	uncharacterized protein LOC122992034 isoform X1							
+N0.HOG0019560	banded_archerfish	XP_040905998.1	347	lateral signaling target protein 2 homolog							
+N0.HOG0019562	barramundi_perch	XP_018556768.1	478	uncharacterized protein LOC108900274							
+N0.HOG0019578	atlantic_salmon	XP_013988199.2	249	uncharacterized protein LOC106565506							
+N0.HOG0019625	atlantic_salmon	XP_082829784.1	239	uncharacterized protein si:dkey-229e3.2 isoform X1							
+N0.HOG0019632	banded_archerfish	XP_040907988.1	425	uncharacterized protein LOC121191010							
+N0.HOG0019692	atlantic_salmon	XP_014051124.1	375	uncharacterized protein LOC106602793							
+N0.HOG0019722	yellowfin_seabream	XP_036944363.1	415	putative GPI-anchored protein pfl2 isoform X1							
+N0.HOG0019723	brown_marbled_grouper	XP_049418408.1	417	uncharacterized protein LOC125880148							
+N0.HOG0019748	rainbow_trout	XP_021415967.2	558	uncharacterized serine-rich protein C215.13							
+N0.HOG0019816	goldfish	XP_026144353.1	578	protein PRRC2C-like							
+N0.HOG0019851	yellowfin_tuna	XP_044194095.1	333	uncharacterized protein LOC122971483							
+N0.HOG0019859	barramundi_perch	XP_018543503.2	3280	mucin-2							
+N0.HOG0019868	atlantic_bluefin_tuna	XP_067445031.1	706	uncharacterized protein							
+N0.HOG0019869	yellowfin_tuna	XP_044213342.1	801	uncharacterized protein LOC122986240							
+N0.HOG0019884	atlantic_salmon	XP_082826410.1	762	uncharacterized protein LOC106589161							
+N0.HOG0019931	red_bellied_piranha	XP_017553221.1	335	uncharacterized protein LOC108427519 isoform X1							
+N0.HOG0019953	yellowfin_tuna	XP_044215321.1	289	uncharacterized protein LOC122987485 isoform X1							
+N0.HOG0019972	crucian_carp	XP_059379316.1	443	uncharacterized protein LOC132114936 isoform X1							
+N0.HOG0020060	brown_marbled_grouper	XP_049425171.1	627	serine-aspartate repeat-containing protein F-like							
+N0.HOG0020066	goldfish	XP_026146428.1	415	uncharacterized protein LOC113120681 isoform X1							
+N0.HOG0020082	yellowfin_tuna	XP_044226036.1	317	golgin subfamily A member 6-like protein 22							
+N0.HOG0020083	giant_grouper	XP_078019785.1	947	uncharacterized protein LOC117246868							
+N0.HOG0020100	yellowfin_seabream	XP_036954640.1	246	uncharacterized protein LOC119019838							
+N0.HOG0020157	barbus_barbus	XP_079287120.1	205	uncharacterized protein							
+N0.HOG0020180	atlantic_salmon	XP_082821631.1	969	uncharacterized protein LOC145862260							
+N0.HOG0020188	banded_archerfish	XP_040887705.1	338	uncharacterized protein LOC121177437							
+N0.HOG0020189	barramundi_perch	XP_018551151.2	400	uncharacterized protein LOC108896483							
+N0.HOG0020197	mexican_tetra	XP_007244148.3	280	neuromodulin							
+N0.HOG0020380	blue_tilapia	XP_031592590.2	362	uncharacterized protein LOC116317847							
+N0.HOG0020399	rainbow_trout	XP_036801471.1	376	uncharacterized protein LOC110489850 isoform X1							
+N0.HOG0020402	yellowfin_seabream	XP_036967443.1	278	uncharacterized protein LOC119026892 isoform X1							
+N0.HOG0020404	barramundi_perch	XP_018520494.1	180	proline-, glutamic acid- and leucine-rich protein 1							
+N0.HOG0020409	yellowfin_tuna	XP_044224725.1	475	trichohyalin-like isoform X1							
+N0.HOG0020417	yellowfin_seabream	XP_036947762.1	645	bromodomain-containing protein DDB_G0280777-like isoform X1							
+N0.HOG0020426	red_bellied_piranha	XP_017575632.2	235	uncharacterized protein LOC108440940							
+N0.HOG0020429	yellowfin_tuna	XP_044227065.1	386	histone-lysine N-methyltransferase 2B-like							
+N0.HOG0020431	yellowfin_tuna	XP_044190720.1	541	clumping factor A-like							
+N0.HOG0020442	atlantic_salmon	XP_014001420.2	171	uncharacterized protein si:rp71-17i16.6							
+N0.HOG0020446	red_bellied_piranha	XP_037403009.1	303	trichohyalin							
+N0.HOG0020456	northern_pike	XP_034146334.1	644	reticulocyte-binding protein 2 homolog a-like							
+N0.HOG0020458	atlantic_salmon	XP_045548429.2	373	uncharacterized protein LOC106567203							
+N0.HOG0020491	chinese_sucker	XP_051500748.1	525	uncharacterized protein si:dkey-1h6.8							
+N0.HOG0020493	red_bellied_piranha	XP_017573939.1	345	uncharacterized protein LOC108439834							
+N0.HOG0020523	chinese_sucker	XP_051570197.1	281	uncharacterized protein LOC127450271							
+N0.HOG0020544	chinese_sucker	XP_051544511.1	2016	uncharacterized protein LOC127435250							
+N0.HOG0020550	mexican_tetra	XP_049324198.1	351	uncharacterized protein LOC103025085 isoform X1							
+N0.HOG0020574	barbus_barbus	XP_079276722.1	757	uncharacterized protein isoform 1							
+N0.HOG0020602	boesemans_rainbowfish	XP_041867925.1	341	uncharacterized protein LOC121656825							
+N0.HOG0020603	yellowfin_seabream	XP_036948585.1	282	wiskott-Aldrich syndrome protein homolog							
+N0.HOG0020631	rainbow_trout	XP_036840426.1	239	uncharacterized protein LOC118965475 isoform X1							
+N0.HOG0020639	yellowfin_tuna	XP_044195563.1	932	uncharacterized protein LOC122972484 isoform X1							
+N0.HOG0020653	yellowfin_seabream	XP_036955034.1	730	structural maintenance of chromosomes protein 3 homolog							
+N0.HOG0020692	atlantic_salmon	XP_014057694.1	136	uncharacterized protein LOC106606097							
+N0.HOG0020800	barbus_barbus	XP_079260754.1	349	uncharacterized protein isoform 1							
+N0.HOG0020826	goldfish	XP_026091406.1	704	uncharacterized protein LOC113064732							
+N0.HOG0020866	goldfish	XP_026139723.1	428	uncharacterized protein LOC113116079 isoform X1							
+N0.HOG0020873	barramundi_perch	XP_018527318.2	475	trichohyalin							
+N0.HOG0020929	cuckoo_wrasse	XP_060893234.1	286	mucin-2-like							
+N0.HOG0020930	southern_bluefin_tuna	XP_042277709.1	424	uncharacterized protein LOC121904180 isoform X1							
+N0.HOG0020931	barramundi_perch	XP_050931546.1	330	uncharacterized protein LOC127143257							
+N0.HOG0020932	cuckoo_wrasse	XP_060887894.1	1552	mucin-2-like							
+N0.HOG0020949	southern_bluefin_tuna	XP_042274280.1	773	uncharacterized protein LOC121901517 isoform X1							
+N0.HOG0020950	atlantic_bluefin_tuna	XP_067460457.1	563	uncharacterized protein							
+N0.HOG0020951	yellowfin_tuna	XP_044224262.1	451	zyxin-like							
+N0.HOG0020974	rainbow_trout	XP_021443265.1	125	mediator of RNA polymerase II transcription subunit 19a							
+N0.HOG0020980	mexican_tetra	XP_049336948.1	392	uncharacterized protein LOC111196884							
+N0.HOG0020989	rainbow_trout	XP_036823253.1	234	uncharacterized protein LOC110508415							
+N0.HOG0021024	crucian_carp	XP_059366470.1	571	uncharacterized protein LOC132105406							
+N0.HOG0021039	barbus_barbus	XP_079290296.1	1166	uncharacterized protein isoform 1							
+N0.HOG0021069	chinese_sucker	XP_051524307.1	366	uncharacterized protein LOC127423781 isoform X1							
+N0.HOG0021095	red_bellied_piranha	XP_017573584.2	269	uncharacterized protein LOC108439606							
+N0.HOG0021169	red_bellied_piranha	XP_017575412.1	300	uncharacterized protein LOC108440808							
+N0.HOG0021175	pacific_halibut	XP_047199028.1	298	uncharacterized protein LOC118121105 isoform X1							
+N0.HOG0021234	rainbow_trout	XP_021440208.2	723	trichohyalin-like							
+N0.HOG0021242	southern_bluefin_tuna	XP_042257422.1	337	uncharacterized protein LOC121889493							
+N0.HOG0021250	giant_grouper	XP_078029654.1	456	uncharacterized protein LOC144466465							
+N0.HOG0021251	southern_bluefin_tuna	XP_042278645.1	1463	uncharacterized protein LOC121904915							
+N0.HOG0021260	giant_grouper	XP_033466055.2	860	uncharacterized protein LOC117246306							
+N0.HOG0021261	atlantic_bluefin_tuna	XP_067437910.1	278	uncharacterized protein isoform X1							
+N0.HOG0021271	atlantic_bluefin_tuna	XP_067453661.1	652	proteoglycan 4-like							
+N0.HOG0021272	atlantic_bluefin_tuna	XP_067454244.1	431	golgin subfamily A member 6-like protein 22							
+N0.HOG0021276	brown_marbled_grouper	XP_049448149.1	293	uncharacterized PE-PGRS family protein PE_PGRS10-like isoform X1							
+N0.HOG0021300	red_bellied_piranha	XP_037391801.1	260	uncharacterized protein LOC108414588 isoform X1							
+N0.HOG0021319	goldfish	XP_026053028.1	362	uncharacterized protein LOC113039347							
+N0.HOG0021361	northern_pike	XP_010899527.3	355	uncharacterized protein LOC105028462							
+N0.HOG0021371	atlantic_salmon	XP_082818229.1	156	uncharacterized protein LOC145860909							
+N0.HOG0021373	rainbow_trout	XP_021435530.2	197	uncharacterized protein LOC110501982							
+N0.HOG0021374	atlantic_salmon	XP_082824382.1	1516	uncharacterized protein LOC106584602							
+N0.HOG0021382	banded_archerfish	XP_040892418.1	123	anther-specific proline-rich protein APG-like isoform X1							
+N0.HOG0021384	banded_archerfish	XP_040896029.1	3210	mucin-2-like isoform X1							
+N0.HOG0021388	barramundi_perch	XP_018553318.1	240	uncharacterized protein LOC108897978							
+N0.HOG0021421	red_bellied_piranha	XP_037396299.1	171	uncharacterized protein si:dkey-109l4.3							
+N0.HOG0021426	chinese_sucker	XP_051529141.1	225	uncharacterized protein LOC127426393							
+N0.HOG0021473	chinese_sucker	XP_051559410.1	674	uncharacterized protein si:ch211-286b5.2 isoform X1							
+N0.HOG0021484	goldfish	XP_026083692.1	257	uncharacterized protein LOC113059423 isoform X1							
+N0.HOG0021492	blue_tilapia	XP_039468525.1	352	uncharacterized protein LOC120440289							
+N0.HOG0021496	crucian_carp	XP_059411982.1	441	uncharacterized protein si:dkey-211g8.8							
+N0.HOG0021507	barramundi_perch	XP_050923002.1	288	myosin heavy chain, muscle isoform X1							
+N0.HOG0021514	giant_grouper	XP_078020357.1	168	uncharacterized protein LOC144459714							
+N0.HOG0021525	brown_marbled_grouper	XP_049460948.1	829	uncharacterized protein LOC125906373							
+N0.HOG0021552	european_flounder	XP_062248929.1	293	uncharacterized protein LOC133957398 isoform X1							
+N0.HOG0021557	goldfish	XP_026094155.1	773	fibrous sheath CABYR-binding protein-like							
+N0.HOG0021565	goldfish	XP_026075446.1	1140	apomucin-like isoform X1							
+N0.HOG0021572	goldfish	XP_026063132.1	420	uncharacterized protein LOC113046536							
+N0.HOG0021612	atlantic_bluefin_tuna	XP_067433152.1	590	trichohyalin-like							
+N0.HOG0021614	southern_bluefin_tuna	XP_042246844.1	761	uncharacterized protein LOC121882563							
+N0.HOG0021619	southern_bluefin_tuna	XP_042277170.1	1094	chitinase-like protein PB1E7.04c							
+N0.HOG0021628	yellowfin_seabream	XP_036951187.1	246	uncharacterized protein LOC119018006 isoform X1							
+N0.HOG0021632	atlantic_bluefin_tuna	XP_067454957.1	81	adipogenesis regulatory factor-like							
+N0.HOG0021753	red_bellied_piranha	XP_037390660.1	610	uncharacterized protein LOC108439767							
+N0.HOG0021760	atlantic_salmon	XP_045551407.2	234	uncharacterized protein LOC106570961 isoform X1							
+N0.HOG0021771	northern_pike	XP_010866485.2	291	uncharacterized protein LOC105008820 isoform X1							
+N0.HOG0021796	rainbow_trout	XP_036830423.1	337	uncharacterized protein LOC118960576							
+N0.HOG0021804	rainbow_trout	XP_021480397.2	1154	uncharacterized protein LOC110538121							
+N0.HOG0021808	atlantic_salmon	XP_082833520.1	142	uncharacterized protein LOC145879999							
+N0.HOG0021811	brown_marbled_grouper	XP_049424504.1	254	uncharacterized protein LOC125883913 isoform X1							
+N0.HOG0021819	giant_grouper	XP_078032148.1	2126	uncharacterized protein LOC117263663						Peptidoglycan hydrolase PcsB-like	
+N0.HOG0021823	goldfish	XP_026106721.1	554	uncharacterized protein LOC113078614							
+N0.HOG0021860	barbus_barbus	XP_079249523.1	183	uncharacterized protein isoform 1							
+N0.HOG0021861	barbus_barbus	XP_079252327.1	465	uncharacterized protein							
+N0.HOG0021867	barbus_barbus	XP_079261475.1	141	uncharacterized protein							
+N0.HOG0021874	goldfish	XP_026133396.1	637	proline-rich protein 36-like							
+N0.HOG0021888	crucian_carp	XP_059395155.1	237	uncharacterized protein LOC132127350							
+N0.HOG0021890	mexican_tetra	XP_022536610.2	834	uncharacterized protein LOC103030033 isoform X1							
+N0.HOG0021897	crucian_carp	XP_059399781.1	242	opioid growth factor receptor-like isoform X1							
+N0.HOG0021907	goldfish	XP_026072686.1	799	BCL-6 corepressor-like protein 1							
+N0.HOG0021930	goldfish	XP_026140410.1	207	uncharacterized protein LOC113116450 isoform X1							
+N0.HOG0021946	goldfish	XP_026108667.1	223	uncharacterized protein LOC113080828							
+N0.HOG0021951	yellowfin_seabream	XP_036974352.1	328	DNA-binding protein HU homolog							
+N0.HOG0021977	yellowfin_seabream	XP_036953089.1	454	dentin sialophosphoprotein-like isoform X1							
+N0.HOG0021982	boesemans_rainbowfish	XP_041828576.1	426	putative protein TPRXL							
+N0.HOG0021985	northern_pike	XP_034147185.1	1259	uncharacterized protein LOC114837653 isoform X1							
+N0.HOG0022003	mexican_tetra	XP_022518204.2	308	uncharacterized protein si:ch211-149b19.4							
+N0.HOG0022021	goldfish	XP_026125656.1	396	uncharacterized protein LOC113107388 isoform X1							
+N0.HOG0022033	crucian_carp	XP_059400703.1	820	uncharacterized protein LOC132132342							
+N0.HOG0022088	northern_pike	XP_019910250.2	290	uncharacterized protein LOC109616722							
+N0.HOG0022113	southern_bluefin_tuna	XP_042253945.1	302	uncharacterized protein LOC121887286							
+N0.HOG0022117	southern_bluefin_tuna	XP_042254973.1	240	uncharacterized protein LOC121887912							
+N0.HOG0022124	atlantic_bluefin_tuna	XP_067441858.1	74	SH3 and multiple ankyrin repeat domains protein 2-like							
+N0.HOG0022130	barramundi_perch	XP_018559157.1	380	early endosome antigen 1							
+N0.HOG0022133	giant_grouper	XP_078025500.1	214	uncharacterized protein LOC144463824							
+N0.HOG0022141	barramundi_perch	XP_018546651.1	330	interaptin							
+N0.HOG0022144	barramundi_perch	XP_018527328.1	228	uncharacterized protein LOC108880343							
+N0.HOG0022185	atlantic_salmon	XP_014009297.2	1070	uncharacterized protein LOC106576586							
+N0.HOG0022208	southern_bluefin_tuna	XP_042290552.1	289	dystrobrevin binding protein 1b isoform X1							
+N0.HOG0022209	rainbow_trout	XP_036809391.1	445	protein DEK isoform X1							
+N0.HOG0022218	northern_pike	XP_034151505.1	423	GATA zinc finger domain-containing protein 14							
+N0.HOG0022222	rainbow_trout	XP_021448040.2	515	fibrous sheath CABYR-binding protein isoform X1							
+N0.HOG0022226	northern_pike	XP_010889926.3	887	bromodomain-containing protein 4							
+N0.HOG0022275	northern_pike	XP_034145027.1	370	dentin sialophosphoprotein							
+N0.HOG0022280	rainbow_trout	XP_036808169.1	1160	proline-rich extensin-like protein EPR1 isoform X1							
+N0.HOG0022283	northern_pike	XP_019898896.2	537	uncharacterized protein LOC109615055							
+N0.HOG0022286	atlantic_salmon	XP_082821642.1	170	uncharacterized protein LOC145862270							
+N0.HOG0022290	rainbow_trout	XP_036835195.1	328	zinc finger CCCH domain-containing protein 13-like							
+N0.HOG0022297	northern_pike	XP_019909289.1	1175	proteoglycan 4 isoform X1							
+N0.HOG0022305	brown_marbled_grouper	XP_049426445.1	931	uncharacterized protein LOC125885063							
+N0.HOG0022308	barramundi_perch	XP_018540741.1	238	uncharacterized protein LOC108888961							
+N0.HOG0022311	banded_archerfish	XP_040905199.1	201	uncharacterized protein LOC121189309							
+N0.HOG0022312	giant_grouper	XP_033493862.1	159	uncharacterized protein LOC117264140							
+N0.HOG0022314	banded_archerfish	XP_040920805.1	557	uncharacterized protein LOC121199884 isoform X1							
+N0.HOG0022325	red_bellied_piranha	XP_017569691.1	200	uncharacterized protein LOC108437235							
+N0.HOG0022338	goldfish	XP_026099493.1	4924	LOW QUALITY PROTEIN: golgin subfamily B member 1-like							
+N0.HOG0022347	barbus_barbus	XP_079248653.1	703	uncharacterized protein isoform 1							
+N0.HOG0022377	red_bellied_piranha	XP_037396719.1	163	siaz-interacting nuclear protein							
+N0.HOG0022407	rainbow_trout	XP_036824082.1	106	uncharacterized protein si:ch211-202f5.3							
+N0.HOG0022437	crucian_carp	XP_059423156.1	110	uncharacterized protein si:dkey-247k7.2							
+N0.HOG0022466	barramundi_perch	XP_018556794.1	658	proteoglycan 4-like							
+N0.HOG0022477	barramundi_perch	XP_018545832.1	141	uncharacterized protein LOC108892638							
+N0.HOG0022481	yellowfin_tuna	XP_044200651.1	477	synaptonemal complex protein 1-like							
+N0.HOG0022515	boesemans_rainbowfish	XP_041855514.1	295	uncharacterized protein LOC121649052							
+N0.HOG0022524	brown_marbled_grouper	XP_049419384.1	250	uncharacterized protein LOC125880717 isoform X1							
+N0.HOG0022539	giant_grouper	XP_078031415.1	342	uncharacterized protein LOC117267302 isoform X1							
+N0.HOG0022540	copperband_butterflyfish	XP_041802898.1	214	uncharacterized protein LOC121613530							
+N0.HOG0022587	mexican_tetra	XP_022526218.2	627	uncharacterized protein LOC103043728							
+N0.HOG0022588	mexican_tetra	XP_007250463.3	379	uncharacterized protein LOC103027205							
+N0.HOG0022611	european_flounder	XP_062237587.1	546	centrosomal protein of 128 kDa-like							
+N0.HOG0022613	european_flounder	XP_062245128.1	453	DNA ligase 1-like							
+N0.HOG0022641	mexican_tetra	XP_015458012.3	458	uncharacterized protein LOC103044883 isoform X1							
+N0.HOG0022673	northern_pike	XP_019910177.2	377	uncharacterized protein LOC109616709							
+N0.HOG0022693	southern_bluefin_tuna	XP_042261499.1	467	vegetative cell wall protein gp1-like							
+N0.HOG0022700	atlantic_bluefin_tuna	XP_067426745.1	441	trichohyalin-like							
+N0.HOG0022706	southern_bluefin_tuna	XP_042245456.1	253	transcription initiation factor TFIID subunit 11-like							
+N0.HOG0022713	southern_bluefin_tuna	XP_042278406.1	487	kinesin-like protein KIN-7O isoform X1							
+N0.HOG0022719	southern_bluefin_tuna	XP_042267406.1	306	uncharacterized protein LOC121897152							
+N0.HOG0022721	atlantic_bluefin_tuna	XP_067437004.1	709	golgin subfamily A member 6-like protein 25							
+N0.HOG0022729	southern_bluefin_tuna	XP_042258932.1	235	uncharacterized protein LOC121890578							
+N0.HOG0022730	atlantic_bluefin_tuna	XP_067438215.1	498	dentin matrix acidic phosphoprotein 1-like							
+N0.HOG0022732	atlantic_bluefin_tuna	XP_067439157.1	192	microtubule-associated protein 2-like							
+N0.HOG0022733	yellowfin_tuna	XP_044202113.1	311	clusterin-associated protein 1-like							
+N0.HOG0022734	southern_bluefin_tuna	XP_042256028.1	215	uncharacterized protein LOC121888517							
+N0.HOG0022736	atlantic_bluefin_tuna	XP_067442130.1	291	uncharacterized protein							
+N0.HOG0022748	atlantic_bluefin_tuna	XP_067454218.1	200	uncharacterized protein							
+N0.HOG0022760	yellowfin_tuna	XP_044224743.1	204	vicilin-like seed storage protein At2g18540							
+N0.HOG0022765	southern_bluefin_tuna	XP_042286391.1	434	uncharacterized protein LOC121909772 isoform X1							
+N0.HOG0022769	southern_bluefin_tuna	XP_042287702.1	352	formin-like protein 5							
+N0.HOG0022774	atlantic_bluefin_tuna	XP_067467195.1	288	uncharacterized protein							
+N0.HOG0022780	yellowfin_tuna	XP_044230954.1	1039	uncharacterized protein LOC122998243							
+N0.HOG0022787	atlantic_bluefin_tuna	XP_067472527.1	338	uncharacterized protein							
+N0.HOG0022820	atlantic_salmon	XP_013987436.2	267	uncharacterized protein LOC106565156 isoform X1							
+N0.HOG0022822	rainbow_trout	NP_001182104.1	187	proline-rich protein 13							
+N0.HOG0022826	rainbow_trout	XP_021478401.2	1070	uncharacterized protein LOC110537018 isoform X1							
+N0.HOG0022842	rainbow_trout	XP_021467150.2	626	uncharacterized protein LOC110529342							
+N0.HOG0022860	atlantic_salmon	XP_014009032.2	141	uncharacterized protein LOC106576406							
+N0.HOG0022871	rainbow_trout	XP_021476893.2	359	uncharacterized protein LOC110535876 isoform X1							
+N0.HOG0022878	giant_grouper	XP_078028469.1	102	uncharacterized protein LOC144464656 isoform X1							
+N0.HOG0022880	atlantic_salmon	XP_014024777.3	637	uncharacterized protein LOC106584254							
+N0.HOG0022894	rainbow_trout	XP_036799953.1	604	uncharacterized protein LOC110489796 isoform X1							
+N0.HOG0022923	red_bellied_piranha	XP_037398259.1	376	uncharacterized protein LOC119264240							
+N0.HOG0022938	rainbow_trout	XP_036826286.1	429	uncharacterized protein LOC110505063 isoform X1							
+N0.HOG0022967	rainbow_trout	XP_036807282.1	607	uncharacterized protein LOC110496058							
+N0.HOG0022976	atlantic_salmon	XP_082831092.1	151	uncharacterized protein LOC145879470							
+N0.HOG0022987	barbus_barbus	XP_079250064.1	156	uncharacterized protein isoform 1							
+N0.HOG0022988	cuckoo_wrasse	XP_060917790.1	184	mitochondrial fission process protein 1 isoform X1							
+N0.HOG0022996	atlantic_salmon	XP_082816791.1	353	uncharacterized protein LOC145860304							
+N0.HOG0023003	rainbow_trout	XP_036844508.1	498	uncharacterized protein LOC110532594 isoform X1							
+N0.HOG0023019	yellowfin_seabream	XP_036970953.1	200	uncharacterized protein LOC119028789							
+N0.HOG0023039	atlantic_salmon	XP_082829416.1	976	uncharacterized protein LOC106598918							
+N0.HOG0023056	rainbow_trout	XP_036812433.1	278	splicing factor, proline- and glutamine-rich-like							
+N0.HOG0023072	blue_tilapia	XP_039473825.1	204	uncharacterized protein LOC120442135							
+N0.HOG0023078	copperband_butterflyfish	XP_041819184.1	131	ENHANCER OF AG-4 protein 2							
+N0.HOG0023087	barbus_barbus	XP_079232943.1	293	uncharacterized protein							
+N0.HOG0023100	goldfish	XP_026088134.1	201	uncharacterized protein LOC113062470 isoform X1							
+N0.HOG0023113	copperband_butterflyfish	XP_041796625.1	239	uncharacterized protein LOC121609133							
+N0.HOG0023166	barbus_barbus	XP_079268441.1	279	uncharacterized protein							
+N0.HOG0023173	mexican_tetra	XP_022520179.2	217	uncharacterized protein si:dkey-111e8.4 isoform X1							
+N0.HOG0023203	chinese_sucker	XP_051574410.1	113	uncharacterized protein zgc:158701							
+N0.HOG0023212	crucian_carp	XP_059371425.1	163	uncharacterized protein si:ch211-277c7.7							
+N0.HOG0023213	goldfish	XP_026108045.1	1605	mucin-5AC-like							
+N0.HOG0023219	goldfish	XP_026104192.1	200	uncharacterized protein LOC113075715							
+N0.HOG0023220	barbus_barbus	XP_079297796.1	301	uncharacterized protein							
+N0.HOG0023235	barramundi_perch	XP_018535826.1	285	uncharacterized protein LOC108885825							
+N0.HOG0023236	blue_tilapia	XP_039459567.1	220	uncharacterized protein LOC120434953							
+N0.HOG0023243	rainbow_trout	XP_021440375.2	558	uncharacterized protein LOC110505465							
+N0.HOG0023305	boesemans_rainbowfish	XP_041835272.1	333	uncharacterized protein LOC121635922							
+N0.HOG0023316	brown_marbled_grouper	XP_049416298.1	211	uncharacterized protein LOC125878876 isoform X1							
+N0.HOG0023317	brown_marbled_grouper	XP_049417519.1	475	uncharacterized protein LOC125879603							
+N0.HOG0023340	brown_marbled_grouper	XP_049444031.1	373	uncharacterized protein LOC125895890							
+N0.HOG0023343	giant_grouper	XP_078025293.1	711	uncharacterized protein LOC144463777							
+N0.HOG0023346	brown_marbled_grouper	XP_049455586.1	273	uncharacterized transmembrane protein DDB_G0289901-like isoform X1							
+N0.HOG0023349	brown_marbled_grouper	XP_049459048.1	873	GATA zinc finger domain-containing protein 14-like							
+N0.HOG0023360	red_bellied_piranha	XP_037396873.1	333	uncharacterized protein LOC108413401							
+N0.HOG0023367	chinese_sucker	XP_051537249.1	275	uncharacterized protein LOC127431058							
+N0.HOG0023373	goldfish	XP_026069762.1	313	uncharacterized protein LOC113050724							
+N0.HOG0023399	european_flounder	XP_062268127.1	272	uncharacterized protein DDB_G0271670-like							
+N0.HOG0023417	european_flounder	XP_062265592.1	250	uncharacterized protein LOC133972259 isoform X1							
+N0.HOG0023447	crucian_carp	XP_059378392.1	685	uncharacterized transmembrane protein DDB_G0289901-like							
+N0.HOG0023457	crucian_carp	XP_059372358.1	261	uncharacterized protein LOC132109892							
+N0.HOG0023481	goldfish	XP_026078076.1	892	uncharacterized protein LOC113055910							
+N0.HOG0023506	red_bellied_piranha	XP_017541022.1	180	secretory calcium-binding phosphoprotein 9							
+N0.HOG0023524	goldfish	XP_026086248.1	226	uncharacterized protein LOC113061401							
+N0.HOG0023545	european_flounder	XP_062244686.1	172	salivary glue protein Sgs-3-like							
+N0.HOG0023555	rainbow_trout	XP_036790273.1	201	uncharacterized protein LOC118936866 isoform X1							
+N0.HOG0023571	goldfish	XP_026120631.1	149	histone-lysine N-methyltransferase SETD1B-like							
+N0.HOG0023645	red_bellied_piranha	XP_037402300.1	637	axoneme-associated protein mst101(2)-like isoform X1							
+N0.HOG0023652	red_bellied_piranha	XP_017567052.1	332	protein FAM133-like isoform X1							
+N0.HOG0023659	red_bellied_piranha	XP_017560274.1	423	uncharacterized protein LOC108431551							
+N0.HOG0023675	mexican_tetra	XP_049326179.1	607	uncharacterized protein LOC103026298							
+N0.HOG0023693	rainbow_trout	XP_021451552.2	216	uncharacterized protein LOC110518189 isoform X1							
+N0.HOG0023753	yellowfin_tuna	XP_044195622.1	216	uncharacterized protein LOC122972517 isoform X1							
+N0.HOG0023757	yellowfin_tuna	XP_044225968.1	511	uncharacterized protein LOC122995065							
+N0.HOG0023777	atlantic_bluefin_tuna	XP_067428704.1	255	uncharacterized protein							
+N0.HOG0023786	atlantic_bluefin_tuna	XP_067435858.1	548	golgin subfamily A member 6-like protein 24							
+N0.HOG0023790	southern_bluefin_tuna	XP_042258068.1	394	mucin-22-like							
+N0.HOG0023792	atlantic_bluefin_tuna	XP_067437584.1	340	uncharacterized protein							
+N0.HOG0023793	atlantic_bluefin_tuna	XP_067437932.1	242	uncharacterized protein							
+N0.HOG0023794	atlantic_bluefin_tuna	XP_067437951.1	458	golgin subfamily A member 6-like protein 25							
+N0.HOG0023795	yellowfin_tuna	XP_044201067.1	541	uncharacterized protein LOC122976561							
+N0.HOG0023796	southern_bluefin_tuna	XP_042261206.1	576	uncharacterized protein LOC121892295 isoform X1							
+N0.HOG0023800	atlantic_bluefin_tuna	XP_067442061.1	212	autotransporter adhesin BpaC-like							
+N0.HOG0023802	atlantic_bluefin_tuna	XP_067444023.1	313	golgin subfamily A member 6-like protein 22							
+N0.HOG0023806	yellowfin_tuna	XP_044208381.1	434	uncharacterized protein LOC122982854							
+N0.HOG0023816	atlantic_bluefin_tuna	XP_067458614.1	230	uncharacterized protein isoform X1							
+N0.HOG0023818	atlantic_bluefin_tuna	XP_067458713.1	111	serine-aspartate repeat-containing protein C-like							
+N0.HOG0023829	yellowfin_tuna	XP_044228431.1	201	uncharacterized protein LOC122996801							
+N0.HOG0023832	yellowfin_tuna	XP_044229446.1	702	protein starmaker-like							
+N0.HOG0023834	atlantic_bluefin_tuna	XP_067468382.1	270	uncharacterized protein							
+N0.HOG0023835	atlantic_bluefin_tuna	XP_067468588.1	402	uncharacterized protein							
+N0.HOG0023836	atlantic_bluefin_tuna	XP_067469433.1	219	uncharacterized protein isoform X1							
+N0.HOG0023837	atlantic_bluefin_tuna	XP_067470345.1	262	uncharacterized protein							
+N0.HOG0023858	rainbow_trout	NP_001233270.1	145	interleukin 4/13A precursor							
+N0.HOG0023878	rainbow_trout	XP_021412715.2	208	putative uncharacterized protein DDB_G0278921							
+N0.HOG0023895	northern_pike	XP_034144853.1	398	uncharacterized protein LOC105031105 isoform X1							
+N0.HOG0023900	atlantic_salmon	XP_013993543.3	364	uncharacterized protein LOC106568064							
+N0.HOG0023909	rainbow_trout	XP_021468689.1	154	uncharacterized protein LOC110530163 isoform X1							
+N0.HOG0023937	atlantic_salmon	XP_014004038.3	281	uncharacterized protein LOC106573476							
+N0.HOG0023965	rainbow_trout	XP_021434898.2	144	uncharacterized protein LOC110501563							
+N0.HOG0023982	rainbow_trout	XP_021452479.2	808	uncharacterized protein LOC110519930							
+N0.HOG0024001	atlantic_salmon	XP_014035971.3	361	uncharacterized protein LOC106590009							
+N0.HOG0024012	atlantic_salmon	XP_014042993.2	1138	uncharacterized protein LOC106596202							
+N0.HOG0024026	rainbow_trout	XP_036809766.1	341	uncharacterized protein LOC118941381							
+N0.HOG0024037	atlantic_salmon	XP_014055315.3	266	uncharacterized protein LOC106604796							
+N0.HOG0024051	rainbow_trout	XP_036831741.1	359	uncharacterized protein LOC110522270 isoform X1							
+N0.HOG0024154	atlantic_salmon	XP_045572882.2	545	uncharacterized protein LOC106600505							
+N0.HOG0024169	rainbow_trout	XP_021438992.1	153	uncharacterized protein LOC110504551							
+N0.HOG0024176	atlantic_salmon	XP_082811703.1	130	uncharacterized protein LOC145857977							
+N0.HOG0024187	atlantic_salmon	XP_082813232.1	170	uncharacterized protein LOC145858593							
+N0.HOG0024194	atlantic_salmon	XP_082814449.1	270	uncharacterized protein LOC106563869 isoform X1							
+N0.HOG0024215	rainbow_trout	XP_021471186.2	501	cilia- and flagella-associated protein 251 isoform X1							
+N0.HOG0024228	giant_grouper	XP_078024505.1	117	uncharacterized protein LOC144463613							
+N0.HOG0024241	giant_grouper	XP_078022853.1	53	uncharacterized protein LOC144462569							
+N0.HOG0024252	rainbow_trout	XP_021470272.2	967	serine-rich adhesin for platelets							
+N0.HOG0024253	atlantic_salmon	XP_082821649.1	664	uncharacterized protein LOC145862277							
+N0.HOG0024259	atlantic_salmon	XP_082823056.1	117	uncharacterized protein LOC145862545							
+N0.HOG0024272	northern_pike	XP_034152240.1	212	uncharacterized protein LOC117595420 isoform X1							
+N0.HOG0024292	rainbow_trout	XP_021430160.1	141	uncharacterized protein si:dkey-248g15.3 isoform X1							
+N0.HOG0024309	giant_grouper	XP_078025493.1	60	uncharacterized protein LOC144463822							
+N0.HOG0024321	rainbow_trout	XP_036811370.1	275	uncharacterized protein LOC110510381							
+N0.HOG0024323	banded_archerfish	XP_040887449.1	194	salivary glue protein Sgs-3-like isoform X1							
+N0.HOG0024326	banded_archerfish	XP_040892013.1	118	eukaryotic translation initiation factor 3 subunit D-like							
+N0.HOG0024356	chinese_sucker	XP_051535122.1	304	uncharacterized protein LOC127429860 isoform X1							
+N0.HOG0024370	barbus_barbus	XP_079252079.1	1372	uncharacterized protein							
+N0.HOG0024399	barbus_barbus	XP_079270418.1	174	uncharacterized protein isoform 1							
+N0.HOG0024407	goldfish	XP_026101521.1	156	uncharacterized protein LOC113072764							
+N0.HOG0024408	barbus_barbus	XP_079276645.1	726	uncharacterized protein isoform 1							
+N0.HOG0024413	red_bellied_piranha	XP_017542132.2	402	uncharacterized protein LOC108413925 isoform X1							
+N0.HOG0024426	goldfish	XP_026137046.1	413	leucine-rich repeat extensin-like protein 5							
+N0.HOG0024431	barbus_barbus	XP_079287370.1	120	uncharacterized protein							
+N0.HOG0024467	yellowfin_seabream	XP_036961655.1	208	uncharacterized protein LOC119023680							
+N0.HOG0024476	goldfish	XP_026111994.1	4648	hornerin-like						Tubby, N-terminal	
+N0.HOG0024501	barramundi_perch	XP_050925583.1	206	uncharacterized protein LOC108882478 isoform X1							
+N0.HOG0024637	yellowfin_seabream	XP_036945227.1	114	uncharacterized protein LOC119014296 isoform X1							
+N0.HOG0024655	brown_marbled_grouper	XP_049425101.1	222	uncharacterized protein LOC125884250							
+N0.HOG0024657	brown_marbled_grouper	XP_049425183.1	393	prestalk protein-like							
+N0.HOG0024659	brown_marbled_grouper	XP_049426091.1	293	uncharacterized protein LOC125884876							
+N0.HOG0024661	giant_grouper	XP_033479513.1	130	uncharacterized protein LOC117255066							
+N0.HOG0024669	giant_grouper	XP_033488180.1	123	non-histone chromosomal protein HMG-like isoform X1							
+N0.HOG0024673	brown_marbled_grouper	XP_049434791.1	247	uncharacterized protein LOC125890271							
+N0.HOG0024685	brown_marbled_grouper	XP_049443025.1	168	uncharacterized protein LOC125895321							
+N0.HOG0024688	brown_marbled_grouper	XP_049446325.1	300	uncharacterized protein LOC125897217 isoform X1							
+N0.HOG0024689	brown_marbled_grouper	XP_049446337.1	132	uncharacterized protein C53C9.2-like isoform X1							
+N0.HOG0024693	brown_marbled_grouper	XP_049446946.1	324	uncharacterized protein LOC125897592							
+N0.HOG0024696	brown_marbled_grouper	XP_049449053.1	154	period circadian protein-like							
+N0.HOG0024704	giant_grouper	XP_078018801.1	353	uncharacterized protein LOC117264547							
+N0.HOG0024711	brown_marbled_grouper	XP_049458537.1	505	protein starmaker isoform X1							
+N0.HOG0024724	chinese_sucker	XP_051511034.1	349	uncharacterized protein LOC127415998							
+N0.HOG0024745	goldfish	XP_026068540.1	429	mucin-5AC-like							
+N0.HOG0024749	goldfish	XP_026075860.1	1767	mucin-6							
+N0.HOG0024768	chinese_sucker	XP_051559519.1	603	uncharacterized protein LOC127444289							
+N0.HOG0024770	chinese_sucker	XP_051559579.1	325	ameloblastin							
+N0.HOG0024837	goldfish	XP_026072400.1	1000	uncharacterized protein LOC113052228							
+N0.HOG0024839	goldfish	XP_026083880.1	457	uncharacterized protein LOC113059541							
+N0.HOG0024842	goldfish	XP_026113175.1	3045	LOW QUALITY PROTEIN: trichohyalin-like							
+N0.HOG0024844	goldfish	XP_026096795.1	694	hornerin isoform X1							
+N0.HOG0024848	crucian_carp	XP_059366259.1	109	acidic leucine-rich nuclear phosphoprotein 32 family member B-like							
+N0.HOG0024868	goldfish	XP_026088462.1	583	protein transport protein SEC31-like							
+N0.HOG0024869	crucian_carp	XP_059369550.1	277	uncharacterized protein LOC132107334							
+N0.HOG0024886	goldfish	XP_026054878.1	288	ice-structuring glycoprotein-like							
+N0.HOG0024943	crucian_carp	XP_059398275.1	234	uncharacterized protein LOC132130552							
+N0.HOG0024946	goldfish	XP_026091128.1	441	trichohyalin							
+N0.HOG0024980	crucian_carp	XP_059407731.1	483	uncharacterized protein LOC132142112							
+N0.HOG0024985	crucian_carp	XP_059411005.1	315	uncharacterized protein LOC132144239							
+N0.HOG0024992	crucian_carp	XP_059411417.1	286	uncharacterized protein LOC132144884							
+N0.HOG0025025	goldfish	XP_026119061.1	358	uncharacterized protein LOC113098261 isoform X1							
+N0.HOG0025079	european_flounder	XP_062236194.1	220	uncharacterized protein LOC133933249							
+N0.HOG0025080	pacific_halibut	XP_047197244.1	611	chromatin modification-related protein eaf-1-like							
+N0.HOG0025084	giant_grouper	XP_078022757.1	254	uncharacterized protein LOC144462563							
+N0.HOG0025093	european_flounder	XP_062258111.1	321	uncharacterized protein LOC133966985							
+N0.HOG0025100	european_flounder	XP_062265846.1	333	proteoglycan 4-like							
+N0.HOG0025109	yellowfin_seabream	XP_036944481.1	260	uncharacterized protein LOC119013738 isoform X1							
+N0.HOG0025110	giant_grouper	XP_078019126.1	143	uncharacterized protein LOC144458969 isoform X1							
+N0.HOG0025122	yellowfin_tuna	XP_044215397.1	123	uncharacterized protein LOC122987544							
+N0.HOG0025344	mexican_tetra	XP_007229346.3	288	uncharacterized protein LOC103027206							
+N0.HOG0025414	mexican_tetra	XP_007253110.3	549	uncharacterized protein LOC103044443							
+N0.HOG0025431	mexican_tetra	XP_007260888.3	135	serine-aspartate repeat-containing protein C							
+N0.HOG0025456	mexican_tetra	XP_022518197.2	963	uncharacterized protein LOC111188721							
+N0.HOG0025495	mexican_tetra	XP_022530383.2	940	nuclear pore complex protein DDB_G0274915							
+N0.HOG0025506	mexican_tetra	XP_022534187.2	1020	uncharacterized protein LOC103044291							
+N0.HOG0025578	mexican_tetra	XP_049326811.1	158	uncharacterized protein LOC111197442							
+N0.HOG0025589	red_bellied_piranha	XP_017578450.1	479	uncharacterized protein LOC108442769							
+N0.HOG0025601	red_bellied_piranha	XP_017578142.1	309	uncharacterized protein LOC108442560							
+N0.HOG0025617	red_bellied_piranha	XP_017575411.1	256	uncharacterized protein LOC108440807							
+N0.HOG0025646	northern_pike	XP_019897144.1	405	uncharacterized protein LOC109614847 isoform X1							
+N0.HOG0025651	northern_pike	XP_028973144.2	1163	uncharacterized protein LOC114830232							
+N0.HOG0025785	southern_bluefin_tuna	XP_042249638.1	467	uncharacterized transmembrane protein DDB_G0289901-like							
+N0.HOG0025786	southern_bluefin_tuna	XP_042249979.1	292	uncharacterized protein LOC121884932 isoform X1							
+N0.HOG0025791	yellowfin_tuna	XP_044198274.1	255	integumentary mucin A.1-like							
+N0.HOG0025795	yellowfin_tuna	XP_044199222.1	229	uncharacterized protein LOC122975087							
+N0.HOG0025796	southern_bluefin_tuna	XP_042259118.1	306	uncharacterized protein LOC121890696 isoform X1							
+N0.HOG0025798	southern_bluefin_tuna	XP_042260258.1	107	putative ATP-dependent RNA helicase DHX57							
+N0.HOG0025799	southern_bluefin_tuna	XP_042260744.1	458	uncharacterized protein LOC121892036							
+N0.HOG0025801	yellowfin_tuna	XP_044201030.1	711	nuclear pore complex-interacting protein family member B4-like							
+N0.HOG0025806	yellowfin_tuna	XP_044217214.1	231	uncharacterized protein LOC122988723							
+N0.HOG0025808	yellowfin_tuna	XP_044202693.1	175	pectinesterase inhibitor 10-like isoform X1							
+N0.HOG0025818	yellowfin_tuna	XP_044214351.1	150	E3 ubiquitin-protein ligase RNF12-B-like							
+N0.HOG0025821	yellowfin_tuna	XP_044223433.1	214	uncharacterized protein LOC122993370							
+N0.HOG0025826	yellowfin_tuna	XP_044226539.1	392	flocculation protein FLO11-like							

@@ -1,0 +1,16 @@
+## distinct has_eggnog values ##
+  [True] 1057693
+  [False] 80823
+## n_proteins ##	1138516
+## n_species ##	24
+all3	1006189
+d_i_noE	53150
+e_i_noD	32570
+e_d_noI	4895
+e_only	14039
+i_only	12984
+d_only	990
+none	13699
+tot_eggnog	1057693
+tot_diamond	1065224
+tot_interpro	1104893

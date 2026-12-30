@@ -1,0 +1,7 @@
+stage	threshold	n_expanded_rt	n_expanded_cs	n_convergent	score_correlation
+coverage_filtered	1.5	2356	2090	1748	0.2964
+coverage_filtered	2.0	1414	960	596	0.2964
+coverage_filtered	3.0	270	119	30	0.2964
+inflation_corrected	1.5	548	388	132	0.2964
+inflation_corrected	2.0	153	81	16	0.2964
+inflation_corrected	3.0	21	9	0	0.2964

@@ -1,0 +1,5 @@
+model	seed	lambda	epoch	val_micro	val_macro	checkpoint	checkpoint_sha256
+P2_semantic_CL	42	0.1	18	0.7582642996266197	0.4656100462219419	${PHASE2_ROOT}/work/models/P2_semantic_CL/seed_42/lambda_0.1/best.pt	504bb319e74158c05090800988cd9a603ed311f151be5eba0630bc20252c4e8b
+P2_semantic_CL	42	0.05	18	0.7575168333495121	0.4519134288226861	${PHASE2_ROOT}/work/models/P2_semantic_CL/seed_42/lambda_0.05/best.pt	cc1a54067a76303ba59b11711acb5f1a5c17417f215c7fe232ae9171dae68bcf
+P2_semantic_CL	42	0.25	31	0.7457053026699794	0.4543270179175461	${PHASE2_ROOT}/work/models/P2_semantic_CL/seed_42/lambda_0.25/best.pt	801299928e395362f3a11a62823d2c013e40a0c3a1949dd0f09984af3f579208
+P2_semantic_BCE	42	0.0	13	0.7544500617575421	0.4625063816498777	${PHASE2_ROOT}/work/models/P2_semantic_BCE/seed_42/lambda_0/best.pt	a317aaffe64fdc352bebcb1084bd99050f0f54336fc22e4a8f63d063c02f0952

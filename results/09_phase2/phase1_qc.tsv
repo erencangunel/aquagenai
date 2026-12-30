@@ -1,0 +1,79 @@
+metric	measured	reference	status
+n_fasta	25		info
+n_fasta_expected	25	25	ok
+missing_files	0	0	ok
+n_proteins	710585	710585	ok
+duplicate_protein_id	0	0	ok
+n_species	25		info
+n_species_expected	25	25	ok
+species_match_fasta	1	1	ok
+n_excl_gar	691801	691801	ok
+n_spotted_gar	18784	18784	ok
+set_consensus	603313		info
+set_partial	79205		info
+set_none	9283		info
+set_unannotated	18784		info
+n_consensus_incl_gar	603313		info
+n_consensus_excl_gar	603313	603313	ok
+n_none	9283	9283	ok
+n_in_dark7852	7852	7852	ok
+n_dark_strict_column	7852		info
+dark_strict_and_file	7852		info
+none_and_strict_dark_overlap	7834		info
+split_columns	protein_id,species,hog,split		info
+split_duplicate_protein_id	0	0	ok
+n_train	482489	482489	ok
+n_train_hogs	20968	20968	ok
+n_val	59161	59161	ok
+n_val_hogs	2621	2621	ok
+n_test	61663	61663	ok
+n_test_hogs	2621	2621	ok
+hog_split_overlap_pairs	0	0	ok
+spotted_gar_in_split	0	0	ok
+split_outside_consensus	0	0	ok
+split_hog_disagrees_with_index	0	0	ok
+partial_sharing_train_hog	40320	40320	ok
+n_partial	79205		info
+partial_unseen_train_hog	38885		info
+n_test_seq_hash_also_in_train	1		info
+n_test_leaked_hashes	1		info
+n_test_leaked_hogs	1		info
+n_go	117	117	ok
+n_pfam	1000	1000	ok
+go_terms_unique	117	117	ok
+pfam_terms_unique	1000	1000	ok
+Y_go_shape	(710585, 117)	(710585, 117)	ok
+Y_pfam_shape	(710585, 1000)	(710585, 1000)	ok
+Y_go_dtype	uint8		info
+label_protein_id_order_matches_index	1	1	ok
+Y_go_terms_match_txt	1	1	ok
+Y_pfam_terms_match_txt	1	1	ok
+mask_protein_id_order_matches_index	1	1	ok
+mask_go	509621	509621	ok
+mask_pfam	637088	637088	ok
+embedding_files_missing	0	0	ok
+embedding_id_or_array_failures	0	0	ok
+species_whose_ids_txt_order_equals_index	25		info
+prediction_files_missing	0	0	ok
+prediction_columns	protein_id,species,go_terms_called,pfam_terms_called,max_go_prob,max_pfam_prob,go_top5,pfam_top5,go_above_floor,pfam_above_floor,called_mlp,called_mlp_fmax,knn_go_terms_called,knn_pfam_terms_called,called_knn		info
+n_prediction_rows	710585		info
+proteins_missing_prediction	0	0	ok
+called_mlp_disagrees_with_term_lists	0	0	ok
+none_called_any	6365	6365	ok
+none_uncalled	2918	2918	ok
+strict_dark_called_any	5123	5123	ok
+strict_dark_uncalled	2729	2729	ok
+none_called_go	6038		info
+none_called_pfam	1717		info
+strict_dark_called_go	4832		info
+strict_dark_called_pfam	1290		info
+scaler_keys	mean,std		info
+scaler_mean_shape	(1280,)		info
+scaler_std_min	0.033168502151966095		info
+scaler_dim	1280	1280	ok
+mlp_threshold_terms	1117		info
+mlp_threshold_enabled	607		info
+mlp_extra_keys	best_epoch,best_val_auprc,dropout,go_terms,in_dim,n_go,n_pfam,pfam_terms		info
+mlp_state_tensors	12		info
+mlp_state_key_sample	trunk.0.weight,trunk.0.bias,trunk.1.weight,trunk.1.bias,trunk.4.weight,trunk.4.bias,trunk.5.weight,trunk.5.bias		info
+mlp_pt_readable	ok	ok	ok

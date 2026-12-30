@@ -1,0 +1,4 @@
+threshold	n_expanded_rt	n_expanded_cs	n_convergent	score_correlation
+1.5	4417	4244	3192	0.3665
+2.0	2494	1962	1067	0.3665
+3.0	696	466	115	0.3665

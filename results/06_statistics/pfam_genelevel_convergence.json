@@ -1,0 +1,322 @@
+{
+  "protein_level": {
+    "thr1.3_minocc3": {
+      "2": {
+        "obs": 721,
+        "null_mean": 538.382,
+        "p": 0.0227
+      },
+      "3": {
+        "obs": 292,
+        "null_mean": 145.3077,
+        "p": 0.0023
+      },
+      "4": {
+        "obs": 94,
+        "null_mean": 23.5198,
+        "p": 0.0009
+      },
+      "n_testable": 3097
+    },
+    "thr1.5_minocc3": {
+      "2": {
+        "obs": 337,
+        "null_mean": 200.1882,
+        "p": 0.0063
+      },
+      "3": {
+        "obs": 113,
+        "null_mean": 38.1489,
+        "p": 0.002
+      },
+      "4": {
+        "obs": 26,
+        "null_mean": 3.9631,
+        "p": 0.0038
+      },
+      "n_testable": 3097
+    },
+    "thr1.3_minocc5": {
+      "2": {
+        "obs": 434,
+        "null_mean": 351.998,
+        "p": 0.1536
+      },
+      "3": {
+        "obs": 168,
+        "null_mean": 89.6306,
+        "p": 0.042
+      },
+      "4": {
+        "obs": 55,
+        "null_mean": 13.5947,
+        "p": 0.0041
+      },
+      "n_testable": 2123
+    },
+    "thr1.5_minocc5": {
+      "2": {
+        "obs": 180,
+        "null_mean": 120.6903,
+        "p": 0.0907
+      },
+      "3": {
+        "obs": 56,
+        "null_mean": 21.5937,
+        "p": 0.0369
+      },
+      "4": {
+        "obs": 13,
+        "null_mean": 2.2474,
+        "p": 0.0109
+      },
+      "n_testable": 2123
+    },
+    "thr2.0_minocc5": {
+      "2": {
+        "obs": 36,
+        "null_mean": 16.9438,
+        "p": 0.0879
+      },
+      "3": {
+        "obs": 6,
+        "null_mean": 1.6046,
+        "p": 0.0726
+      },
+      "4": {
+        "obs": 0,
+        "null_mean": 0.0697,
+        "p": 1.0
+      },
+      "n_testable": 2123
+    },
+    "thr3.0_minocc5": {
+      "2": {
+        "obs": 2,
+        "null_mean": 1.278,
+        "p": 0.3338
+      },
+      "3": {
+        "obs": 0,
+        "null_mean": 0.111,
+        "p": 1.0
+      },
+      "4": {
+        "obs": 0,
+        "null_mean": 0.0028,
+        "p": 1.0
+      },
+      "n_testable": 2123
+    },
+    "thr1.5_minocc10": {
+      "2": {
+        "obs": 59,
+        "null_mean": 62.1736,
+        "p": 0.4613
+      },
+      "3": {
+        "obs": 16,
+        "null_mean": 11.0425,
+        "p": 0.2243
+      },
+      "4": {
+        "obs": 3,
+        "null_mean": 1.1098,
+        "p": 0.1302
+      },
+      "n_testable": 1192
+    },
+    "thr2.0_minocc10": {
+      "2": {
+        "obs": 9,
+        "null_mean": 9.2289,
+        "p": 0.4071
+      },
+      "3": {
+        "obs": 1,
+        "null_mean": 0.8427,
+        "p": 0.3387
+      },
+      "4": {
+        "obs": 0,
+        "null_mean": 0.0292,
+        "p": 1.0
+      },
+      "n_testable": 1192
+    }
+  },
+  "gene_level": {
+    "thr1.3_minocc3": {
+      "2": {
+        "obs": 118,
+        "null_mean": 88.9985,
+        "p": 0.1363
+      },
+      "3": {
+        "obs": 51,
+        "null_mean": 24.1796,
+        "p": 0.0331
+      },
+      "4": {
+        "obs": 16,
+        "null_mean": 4.264,
+        "p": 0.0161
+      },
+      "n_testable": 2412
+    },
+    "thr1.5_minocc3": {
+      "2": {
+        "obs": 43,
+        "null_mean": 33.409,
+        "p": 0.2579
+      },
+      "3": {
+        "obs": 15,
+        "null_mean": 6.6232,
+        "p": 0.1095
+      },
+      "4": {
+        "obs": 6,
+        "null_mean": 0.8616,
+        "p": 0.0133
+      },
+      "n_testable": 2412
+    },
+    "thr1.3_minocc5": {
+      "2": {
+        "obs": 44,
+        "null_mean": 53.9332,
+        "p": 0.6366
+      },
+      "3": {
+        "obs": 13,
+        "null_mean": 13.1683,
+        "p": 0.4117
+      },
+      "4": {
+        "obs": 6,
+        "null_mean": 2.0247,
+        "p": 0.0659
+      },
+      "n_testable": 1411
+    },
+    "thr1.5_minocc5": {
+      "2": {
+        "obs": 15,
+        "null_mean": 20.0527,
+        "p": 0.632
+      },
+      "3": {
+        "obs": 5,
+        "null_mean": 3.7719,
+        "p": 0.2751
+      },
+      "4": {
+        "obs": 3,
+        "null_mean": 0.4513,
+        "p": 0.0272
+      },
+      "n_testable": 1411
+    },
+    "thr2.0_minocc5": {
+      "2": {
+        "obs": 7,
+        "null_mean": 4.1931,
+        "p": 0.2422
+      },
+      "3": {
+        "obs": 1,
+        "null_mean": 0.4822,
+        "p": 0.2291
+      },
+      "4": {
+        "obs": 0,
+        "null_mean": 0.0156,
+        "p": 1.0
+      },
+      "n_testable": 1411
+    },
+    "thr3.0_minocc5": {
+      "2": {
+        "obs": 0,
+        "null_mean": 0.5405,
+        "p": 1.0
+      },
+      "3": {
+        "obs": 0,
+        "null_mean": 0.0328,
+        "p": 1.0
+      },
+      "4": {
+        "obs": 0,
+        "null_mean": 0.0009,
+        "p": 1.0
+      },
+      "n_testable": 1411
+    },
+    "thr1.5_minocc10": {
+      "2": {
+        "obs": 9,
+        "null_mean": 11.911,
+        "p": 0.5925
+      },
+      "3": {
+        "obs": 2,
+        "null_mean": 2.2633,
+        "p": 0.4654
+      },
+      "4": {
+        "obs": 1,
+        "null_mean": 0.2259,
+        "p": 0.1458
+      },
+      "n_testable": 667
+    },
+    "thr2.0_minocc10": {
+      "2": {
+        "obs": 3,
+        "null_mean": 1.8537,
+        "p": 0.2899
+      },
+      "3": {
+        "obs": 0,
+        "null_mean": 0.1948,
+        "p": 1.0
+      },
+      "4": {
+        "obs": 0,
+        "null_mean": 0.0099,
+        "p": 1.0
+      },
+      "n_testable": 667
+    }
+  },
+  "n_families_protein": 7066,
+  "n_families_gene": 7066,
+  "species": [
+    "atlantic_bluefin_tuna",
+    "atlantic_salmon",
+    "banded_archerfish",
+    "barbus_barbus",
+    "barramundi_perch",
+    "blue_tilapia",
+    "boesemans_rainbowfish",
+    "brown_marbled_grouper",
+    "chinese_sucker",
+    "common_dab",
+    "copperband_butterflyfish",
+    "crucian_carp",
+    "cuckoo_wrasse",
+    "european_flounder",
+    "giant_grouper",
+    "goldfish",
+    "mexican_tetra",
+    "northern_pike",
+    "pacific_halibut",
+    "rainbow_trout",
+    "red_bellied_piranha",
+    "southern_bluefin_tuna",
+    "yellowfin_seabream",
+    "yellowfin_tuna"
+  ]
+}

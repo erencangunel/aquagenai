@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+title: >-
+  AQUAGENAI: a scalable deep learning framework for high-throughput
+  functional annotation of teleost fish genomes
+message: >-
+  Unpublished research code. If you use this software or its outputs, please
+  cite it as below.
+type: software
+authors:
+  - given-names: FIRST-NAME
+    family-names: LAST-NAME
+    email: EMAIL@INSTITUTION
+    affiliation: INSTITUTION
+    orcid: https://orcid.org/0000-0000-0000-0000
+  - given-names: FIRST-NAME
+    family-names: LAST-NAME
+    affiliation: INSTITUTION
+    orcid: https://orcid.org/0000-0000-0000-0000
+repository-code: https://github.com/erencangunel/aquagenai
+url: https://github.com/erencangunel/aquagenai
+abstract: >-
+  Pipeline and models for consistent functional annotation of 25 ray-finned fish
+  proteomes (24 teleosts and the spotted gar outgroup; 1,138,516 proteins,
+  710,585 canonical). Part 1 runs six annotation tools, orthology inference and
+  four aggregation layers, and tests a convergent whole-genome-duplication
+  retention hypothesis against a phylogeny-matched null. Part 2 trains a frozen
+  ESM-2 650M embedding with a two-headed GO-slim and Pfam classifier, and a
+  contrastive GO-text alignment experiment with random-vector and shuffled-label
+  controls. Both the convergence hypothesis and the semantic contribution of the
+  GO text failed against their controls; the negative results are reported.
+keywords:
+  - teleost
+  - functional annotation
+  - gene ontology
+  - protein language model
+  - ESM-2
+  - comparative genomics
+  - whole-genome duplication
+  - dark proteome
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"
+references:
+  - type: software
+    title: ESM-2
+    notes: esm2_t33_650M_UR50D via fair-esm 2.0.0
+  - type: software
+    title: OrthoFinder
+    version: 2.5.5
+  - type: software
+    title: InterProScan
+    version: 5.68-100.0
+  - type: software
+    title: eggNOG-mapper
+    version: 2.1.12
+  - type: software
+    title: all-MiniLM-L6-v2
+    notes: >-
+      sentence-transformers, revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41

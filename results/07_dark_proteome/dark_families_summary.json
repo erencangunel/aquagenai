@@ -1,0 +1,200 @@
+{
+ "n_B2_families": 415,
+ "n_B2_proteins": 2237,
+ "species_dist": {
+  "2": 200,
+  "3": 79,
+  "4": 47,
+  "5": 22,
+  "6": 20,
+  "7": 5,
+  "8": 6,
+  "9": 5,
+  "10": 5,
+  "11": 3,
+  "12": 6,
+  "13": 4,
+  "14": 1,
+  "15": 3,
+  "16": 1,
+  "17": 1,
+  "18": 2,
+  "19": 1,
+  "21": 2,
+  "22": 1,
+  "23": 1
+ },
+ "fam_ge5sp": 89,
+ "fam_ge10sp": 31,
+ "fam_ge15sp": 12,
+ "fam_ge20sp": 4,
+ "median_len_ge10": 298.0,
+ "fully_dark_fams": 386,
+ "top20": [
+  {
+   "hog": "N0.HOG0017481",
+   "n_dark_prot": 23,
+   "n_dark_species": 23,
+   "hog_total_species": 23,
+   "median_len": 164.0
+  },
+  {
+   "hog": "N0.HOG0015619",
+   "n_dark_prot": 26,
+   "n_dark_species": 22,
+   "hog_total_species": 23,
+   "median_len": 141.0
+  },
+  {
+   "hog": "N0.HOG0017914",
+   "n_dark_prot": 21,
+   "n_dark_species": 21,
+   "hog_total_species": 21,
+   "median_len": 87.0
+  },
+  {
+   "hog": "N0.HOG0017770",
+   "n_dark_prot": 22,
+   "n_dark_species": 21,
+   "hog_total_species": 21,
+   "median_len": 107.5
+  },
+  {
+   "hog": "N0.HOG0018029",
+   "n_dark_prot": 20,
+   "n_dark_species": 19,
+   "hog_total_species": 19,
+   "median_len": 126.5
+  },
+  {
+   "hog": "N0.HOG0018252",
+   "n_dark_prot": 19,
+   "n_dark_species": 18,
+   "hog_total_species": 19,
+   "median_len": 212.0
+  },
+  {
+   "hog": "N0.HOG0018035",
+   "n_dark_prot": 20,
+   "n_dark_species": 18,
+   "hog_total_species": 18,
+   "median_len": 139.5
+  },
+  {
+   "hog": "N0.HOG0018089",
+   "n_dark_prot": 19,
+   "n_dark_species": 17,
+   "hog_total_species": 18,
+   "median_len": 445.0
+  },
+  {
+   "hog": "N0.HOG0018823",
+   "n_dark_prot": 17,
+   "n_dark_species": 16,
+   "hog_total_species": 16,
+   "median_len": 257.0
+  },
+  {
+   "hog": "N0.HOG0018923",
+   "n_dark_prot": 15,
+   "n_dark_species": 15,
+   "hog_total_species": 16,
+   "median_len": 426.0
+  },
+  {
+   "hog": "N0.HOG0019125",
+   "n_dark_prot": 15,
+   "n_dark_species": 15,
+   "hog_total_species": 15,
+   "median_len": 311.0
+  },
+  {
+   "hog": "N0.HOG0018893",
+   "n_dark_prot": 16,
+   "n_dark_species": 15,
+   "hog_total_species": 15,
+   "median_len": 287.0
+  },
+  {
+   "hog": "N0.HOG0018680",
+   "n_dark_prot": 17,
+   "n_dark_species": 14,
+   "hog_total_species": 14,
+   "median_len": 95.0
+  },
+  {
+   "hog": "N0.HOG0019578",
+   "n_dark_prot": 13,
+   "n_dark_species": 13,
+   "hog_total_species": 13,
+   "median_len": 217.0
+  },
+  {
+   "hog": "N0.HOG0018883",
+   "n_dark_prot": 15,
+   "n_dark_species": 13,
+   "hog_total_species": 14,
+   "median_len": 330.0
+  },
+  {
+   "hog": "N0.HOG0019632",
+   "n_dark_prot": 13,
+   "n_dark_species": 13,
+   "hog_total_species": 13,
+   "median_len": 418.0
+  },
+  {
+   "hog": "N0.HOG0019527",
+   "n_dark_prot": 13,
+   "n_dark_species": 13,
+   "hog_total_species": 13,
+   "median_len": 920.0
+  },
+  {
+   "hog": "N0.HOG0019562",
+   "n_dark_prot": 13,
+   "n_dark_species": 12,
+   "hog_total_species": 12,
+   "median_len": 411.0
+  },
+  {
+   "hog": "N0.HOG0018869",
+   "n_dark_prot": 15,
+   "n_dark_species": 12,
+   "hog_total_species": 13,
+   "median_len": 584.0
+  },
+  {
+   "hog": "N0.HOG0019560",
+   "n_dark_prot": 13,
+   "n_dark_species": 12,
+   "hog_total_species": 12,
+   "median_len": 319.0
+  }
+ ],
+ "A_hogs": 744,
+ "B_hogs": 205,
+ "B_by_species": {
+  "mexican_tetra": 97,
+  "northern_pike": 76,
+  "rainbow_trout": 59,
+  "goldfish": 59,
+  "atlantic_salmon": 48,
+  "barbus_barbus": 46,
+  "red_bellied_piranha": 45,
+  "blue_tilapia": 41,
+  "yellowfin_seabream": 40,
+  "barramundi_perch": 32,
+  "chinese_sucker": 32,
+  "boesemans_rainbowfish": 30,
+  "brown_marbled_grouper": 13,
+  "pacific_halibut": 13,
+  "giant_grouper": 13,
+  "cuckoo_wrasse": 10,
+  "atlantic_bluefin_tuna": 8,
+  "european_flounder": 7,
+  "banded_archerfish": 5,
+  "crucian_carp": 4,
+  "southern_bluefin_tuna": 4
+ }
+}

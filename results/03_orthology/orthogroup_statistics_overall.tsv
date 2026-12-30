@@ -1,0 +1,16 @@
+metric	value
+n_species	25.0
+n_HOGs	25888.0
+n_genes_in_HOGs	701792.0
+n_HOGs_all_species_present	13102.0
+n_single_copy_HOGs_all_species	265.0
+n_species_specific_HOGs	1287.0
+n_genes_in_species_specific_HOGs	5089.0
+mean_HOG_size	27.11
+median_HOG_size	29.0
+max_HOG_size	1623.0
+mean_species_per_HOG	18.18
+core_HOGs_25of25	13102.0
+soft_core_HOGs_23to24	2842.0
+shell_HOGs_2to22	8657.0
+cloud_HOGs_1species	1287.0

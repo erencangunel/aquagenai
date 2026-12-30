@@ -1,0 +1,21 @@
+protein_id	species	tier	category	product	p2_terms	p1_terms	validation_status	model
+XP_036801450.1	rainbow_trout	C_unassigned	both_called	extensin-like	GO:0003824	GO:0098772	unverified_prediction	P2_semantic_CL
+XP_059400032.1	crucian_carp	C_unassigned	both_called	keratin-associated protein 5-3-like		GO:0060089;GO:0003723	unverified_prediction	P2_semantic_CL
+XP_049330232.1	mexican_tetra	B2_dark_clade	both_called	uncharacterized protein zgc:193726	GO:0005576	GO:0048856;GO:0005576	unverified_prediction	P2_semantic_CL
+XP_082828239.1	atlantic_salmon	A_rescuable	both_called	uncharacterized protein LOC145876321	GO:0060089	GO:0003824	unverified_prediction	P2_semantic_CL
+XP_059387401.1	crucian_carp	A_rescuable	both_called	uncharacterized protein LOC132121707 isoform X1	GO:0060089	GO:0060089	unverified_prediction	P2_semantic_CL
+XP_044200202.1	yellowfin_tuna	A_rescuable	neither	centriolin-like			unverified_prediction	P2_semantic_CL
+XP_082831290.1	atlantic_salmon	A_rescuable	neither	uncharacterized protein LOC145879506 isoform X1			unverified_prediction	P2_semantic_CL
+XP_026105915.1	goldfish	B_lineage_restricted	neither	uncharacterized protein LOC113077861			unverified_prediction	P2_semantic_CL
+XP_036806951.1	rainbow_trout	C_unassigned	neither	mucin-2-like			unverified_prediction	P2_semantic_CL
+XP_021460540.2	rainbow_trout	B2_dark_clade	neither	uncharacterized protein LOC110524903 isoform X1			unverified_prediction	P2_semantic_CL
+XP_026100039.1	goldfish	A_rescuable	p1_only	uncharacterized protein LOC113070834		GO:0003824;GO:0140096	unverified_prediction	P2_semantic_CL
+XP_036835056.1	rainbow_trout	C_unassigned	p1_only	uncharacterized threonine-rich GPI-anchored glycoprotein PJ4664.02-like		GO:0003824;GO:0060089	unverified_prediction	P2_semantic_CL
+XP_078020752.1	giant_grouper	B2_dark_clade	p1_only	uncharacterized protein LOC144459855		GO:0060089	unverified_prediction	P2_semantic_CL
+XP_059367782.1	crucian_carp	A_rescuable	p1_only	uncharacterized protein LOC132106145 isoform X1		GO:0003824;GO:0016740;GO:0016787;GO:0140096	unverified_prediction	P2_semantic_CL
+XP_031595893.2	blue_tilapia	A_rescuable	p1_only	uncharacterized protein LOC116320423 isoform X1		GO:0007155	unverified_prediction	P2_semantic_CL
+XP_026089439.1	goldfish	A_rescuable	p2_only	uncharacterized protein LOC113063333 isoform X1	GO:0003824		unverified_prediction	P2_semantic_CL
+XP_031593135.1	blue_tilapia	B2_dark_clade	p2_only	fibrous sheath CABYR-binding protein-like	GO:0003824;GO:0016787;GO:0055086		unverified_prediction	P2_semantic_CL
+XP_060901078.1	cuckoo_wrasse	A_rescuable	p2_only	transcription factor HES-7-like	GO:0005576		unverified_prediction	P2_semantic_CL
+XP_060886636.1	cuckoo_wrasse	A_rescuable	p2_only	uncharacterized protein C17orf114	GO:0003824		unverified_prediction	P2_semantic_CL
+XP_017540988.1	red_bellied_piranha	A_rescuable	p2_only	uncharacterized protein LOC108413130 isoform X1	GO:0003824		unverified_prediction	P2_semantic_CL

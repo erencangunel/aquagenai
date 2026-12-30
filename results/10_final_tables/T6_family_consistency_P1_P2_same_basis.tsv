@@ -1,0 +1,3 @@
+model	jaccard_double_empty_counted_as_1	jaccard_nonempty_pairs_only	n_families_with_nonempty_pairs	null_mean_nonempty	null_p95	perm_p	n_perm	n_families	called_fraction
+P1	0.5801761	0.3375939	323	0.044019435	0.052444767	0.005	199	415	0.5292802860974519
+P2_CL	0.55685216	0.31696346	325	0.05544145	0.06540597	0.005	199	415	0.5507375949932946
