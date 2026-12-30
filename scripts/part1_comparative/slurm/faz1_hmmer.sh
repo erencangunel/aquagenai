@@ -23,7 +23,9 @@
 #SBATCH --error=logs/faz1_hmmer_%A_%a.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
+module load $MINIFORGE_MODULE
 conda activate "$BIO_ENV"
 
 MANIFEST=$RESULTS/manifests/chunks.tsv

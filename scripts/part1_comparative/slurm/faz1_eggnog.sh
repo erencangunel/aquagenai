@@ -1,18 +1,35 @@
 #!/bin/bash
+# =====================================================================
+# FAZ 1 — eggNOG-mapper
+# =====================================================================
+# Girdi : manifest.tsv satirindaki chunk FASTA
+# Cikis : $RESULTS/annotations/eggnog/{species}/chunk_{id}.emapper.annotations
+#
+# ORTHOLOG-BAZLI GO + COG + PFAM + KEGG aktarimi. --go_evidence non-electronic
+# ile IEA atanlari disliyoruz (gold standard bulasimini onlemek icin).
+#
+# NOT: Conda ENV DEGIL — HPC module load kullaniyoruz.
+#
+# Paralelizm : SLURM array — manifest satiri basina 1 task
+# Bagimlilik : faz1_chunk + faz1_manifest
+# =====================================================================
+
 #SBATCH --job-name=faz1_eggnog
 #SBATCH --partition=YOUR_CPU_PARTITION
 #SBATCH --qos=YOUR_CPU_QOS
 #SBATCH --account=YOUR_SLURM_ACCOUNT
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=16
+#SBATCH --cpus-per-task=32
 #SBATCH --time=08:00:00
 #SBATCH --output=logs/faz1_eggnog_%A_%a.out
 #SBATCH --error=logs/faz1_eggnog_%A_%a.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
 
+# conda DEGIL, module load
 source /etc/profile.d/modules.sh 2>/dev/null || true
+module load miniforge/24.3.0-0
 module load "$EGGNOG_MODULE"
 
 MANIFEST=$RESULTS/manifests/chunks.tsv
@@ -35,7 +52,7 @@ emapper.py \
     --data_dir "$EGGNOG_DATA" \
     --output "$PREFIX" \
     --output_dir "$OUT_DIR" \
-    --tax_scope auto \
+    --tax_scope 7898 \
     --go_evidence non-electronic \
     --target_orthologs all \
     --cpu $SLURM_CPUS_PER_TASK \

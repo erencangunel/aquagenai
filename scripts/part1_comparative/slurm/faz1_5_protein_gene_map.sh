@@ -35,7 +35,7 @@ mkdir -p "$OUT_DIR" logs
 # $GENOMES set degilse fallback
 GENOMES_DIR="${GENOMES:-${AQUAGENAI_DATA_ROOT}/genomes}"
 
-SPECIES_LIST="${RESULTS}/species_list.txt"
+SPECIES_LIST="${AQUAGENAI_WORK_ROOT}/species.txt"
 if [[ ! -f "$SPECIES_LIST" ]]; then
     echo "[map] ERR: $SPECIES_LIST yok"
     exit 1

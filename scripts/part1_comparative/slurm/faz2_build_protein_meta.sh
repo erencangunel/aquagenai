@@ -10,7 +10,7 @@
 #SBATCH --output=${AQUAGENAI_WORK_ROOT}/logs/faz2_meta_%j.out
 #SBATCH --error=${AQUAGENAI_WORK_ROOT}/logs/faz2_meta_%j.err
 
-set -euo pipefail
+set -eo pipefail
 set -x
 
 echo "[faz2_meta] hostname=$(hostname)"
@@ -34,10 +34,9 @@ python -c "import pandas" >/dev/null 2>&1 || {
 SCRIPT="$PYTHON_DIR/build_protein_meta_table_specieswise.py"
 OUT_DIR="$RESULTS/tables/protein_meta"
 PFAM_DAT="$INTERPRO_HOME/data/pfam/37.0/pfam_a.dat"
-# Mapping dosyasi OUT_DIR DISINDA — Python script out_dir'i siliyor
 PFAM_MAP="$RESULTS/tables/pfam_id2name.tsv"
 
-mkdir -p "$OUT_DIR" "$RESULTS/tables" "$RESULTS/reports" "$LOGS"
+mkdir -p "$OUT_DIR" "$RESULTS/tables" "$RESULTS/reports" "$LOGS" 
 
 # Pfam ID -> Name mapping olustur
 if [[ -f "$PFAM_DAT" && ! -s "$PFAM_MAP" ]]; then

@@ -1,6 +1,5 @@
 #!/bin/bash
 # =====================================================================
-# FAZ 5 — OrthoFinder (20 teleost + 1 outgroup, canonical isoform input)
 # =====================================================================
 #
 # OUTGROUP: spotted_gar (Lepisosteus oculatus, GCF_000242695.1)
@@ -65,9 +64,8 @@
 #SBATCH --account=YOUR_SLURM_ACCOUNT
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=128
-#SBATCH --mem=320G
-#SBATCH --time=30:00:00
+#SBATCH --cpus-per-task=64
+#SBATCH --time=48:00:00
 #SBATCH --output=logs/faz5_orthofinder_%j.out
 #SBATCH --error=logs/faz5_orthofinder_%j.err
 
@@ -112,7 +110,7 @@ fi
 
 n_files=$(ls "$INPUT_DIR"/*.fa 2>/dev/null | wc -l)
 # 20 teleost + 1 outgroup (spotted_gar) = 21 bekleniyor
-EXPECTED_N=21
+EXPECTED_N=25
 if [[ "$n_files" -ne "$EXPECTED_N" ]]; then
     echo "[ortho] ERR: $INPUT_DIR'de $EXPECTED_N .fa dosyasi bekleniyor, $n_files bulundu."
     ls "$INPUT_DIR"/*.fa
@@ -182,12 +180,12 @@ orthofinder \
     -f "$SYMLINK_DIR" \
     -o "$WORK_DIR/output" \
     -t "$SLURM_CPUS_PER_TASK" \
-    -a 32 \
+    -a 16 \
     -S diamond \
     -M msa \
     -A mafft \
     -T fasttree \
-    -n teleost20
+    -n teleost25
 
 echo ""
 echo "[ortho] === ORTHOFINDER DONE $(date) ==="

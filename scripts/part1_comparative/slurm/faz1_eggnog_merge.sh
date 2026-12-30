@@ -26,13 +26,13 @@
 #SBATCH --error=logs/faz1_eggnog_merge_%A_%a.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
 
 SPECIES=$(get_species $SLURM_ARRAY_TASK_ID)
 IN_DIR=$RESULTS/annotations/eggnog/$SPECIES
 OUT=$RESULTS/annotations/eggnog/$SPECIES.emapper.annotations
 
-FIRST=$(ls "$IN_DIR"/chunk_*.emapper.annotations | head -n1)
+FIRST=$(ls "$IN_DIR"/chunk_*.emapper.annotations | head -n1 || true)
 echo "[faz1_eggnog_merge] species=$SPECIES"
 
 {

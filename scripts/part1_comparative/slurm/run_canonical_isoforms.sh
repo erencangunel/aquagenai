@@ -4,8 +4,7 @@
 #SBATCH --qos=YOUR_CPU_QOS
 #SBATCH --account=YOUR_SLURM_ACCOUNT
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=4
-#SBATCH --mem=16G
+#SBATCH --cpus-per-task=16
 #SBATCH --time=00:30:00
 #SBATCH --output=logs/canonical_isoforms_%j.out
 #SBATCH --error=logs/canonical_isoforms_%j.err

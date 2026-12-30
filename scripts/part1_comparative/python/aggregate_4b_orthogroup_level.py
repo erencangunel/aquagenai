@@ -7,7 +7,7 @@ fonksiyon konsensusu. CAFE5 ve gene family evolution analizinin temeli.
 
 Input:
     $RESULTS/orthofinder/run/output/Results_*/Phylogenetic_Hierarchical_Orthogroups/N0.tsv
-    $RESULTS/tables/protein_meta/protein_meta_table_v5.tsv.gz
+    $RESULTS/tables/protein_meta/protein_meta_table_v6.tsv.gz
     $RESULTS/tables/species_metadata.tsv
 
 Output:
@@ -62,7 +62,7 @@ def main() -> None:
     n0_path = n0_glob[0]
     print(f"[4b] yukleniyor: {n0_path}", flush=True)
 
-    meta_path     = results / "tables/protein_meta/protein_meta_table_v5.tsv.gz"
+    meta_path     = results / "tables/protein_meta/protein_meta_table_v6.tsv.gz"
     metadata_path = results / "tables/species_metadata.tsv"
     out_dir       = results / "aggregation_tables"
     out_path      = out_dir / "4b_orthogroup_level.tsv"

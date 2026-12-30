@@ -31,7 +31,7 @@
 #SBATCH --error=logs/faz1_manifest_%j.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
 
 MANIFEST=$RESULTS/manifests/chunks.tsv
 mkdir -p "$(dirname $MANIFEST)"

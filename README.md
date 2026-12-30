@@ -113,10 +113,10 @@ sbatch --array=0-24 scripts/part1_comparative/slurm/faz0_seqkit_stats.sh # 2 cpu
 sbatch --array=0-24 scripts/part1_comparative/slurm/faz1_chunk.sh       # 2 cpu, 00:30:00
 sbatch scripts/part1_comparative/slurm/faz1_make_chunk_manifest.sh      # 1 cpu, 00:05:00
 N=$(wc -l < "$RESULTS/manifests/chunks.tsv")
-sbatch --array=0-$((N-1)) scripts/part1_comparative/slurm/faz1_eggnog.sh       # 16 cpu, 08:00:00/task
+sbatch --array=0-$((N-1)) scripts/part1_comparative/slurm/faz1_eggnog.sh       # 32 cpu, 08:00:00/task
 sbatch --array=0-$((N-1)) scripts/part1_comparative/slurm/faz1_interproscan.sh # 16 cpu, 12:00:00/task
 sbatch --array=0-$((N-1)) scripts/part1_comparative/slurm/faz1_hmmer.sh        #  4 cpu, 02:00:00/task
-sbatch --array=0-24 scripts/part1_comparative/slurm/faz1_diamond.sh     #  8 cpu, 01:30:00
+sbatch scripts/part1_comparative/slurm/faz1_diamond.sh                   #  8 cpu, 01:30:00 (array range set in the script)
 sbatch --array=0-24 scripts/part1_comparative/slurm/faz1_signalp.sh     #  8 cpu, 16G, 04:00:00
 sbatch --array=0-24 scripts/part1_comparative/slurm/faz1_deeploc.sh     # 16 cpu, 64G, 12:00:00
 for t in eggnog interproscan hmmer; do
@@ -140,7 +140,7 @@ sbatch scripts/part1_comparative/slurm/run_compare_go.sh
 # ---- Part 1, stage 2.5 and 3: canonical set and orthology (CPU)
 sbatch scripts/part1_comparative/slurm/run_canonical_isoforms.sh        #  4 cpu, 16G
 python scripts/part1_comparative/python/add_outgroup_canonical.py --species spotted_gar
-sbatch scripts/part1_comparative/slurm/faz5_orthofinder.sh              # 128 cpu, 320G, 30:00:00
+sbatch scripts/part1_comparative/slurm/faz5_orthofinder.sh              # 64 cpu, 48:00:00
 python scripts/part1_comparative/python/verify_wgd.py
 
 # ---- Part 1, stage 4 and 5: aggregation and exploratory analysis (CPU, minutes each)

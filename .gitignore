@@ -12,6 +12,8 @@ resources/
 *.obo
 *.hmm
 *.dmnd
+# curated result sequences are tracked explicitly
+!results/**/*.faa
 
 # results and intermediates
 results/**/work/
@@ -25,7 +27,8 @@ interpro_*.tsv*
 diamond_*.tsv*
 eggnog_*.tsv*
 *.tsv.gz
-!results/**/*.tsv.gz        # small curated result tables are tracked explicitly
+# small curated result tables are tracked explicitly
+!results/**/*.tsv.gz
 
 # model weights and embeddings
 *.pt
@@ -46,7 +49,9 @@ slurm-*.out
 benchmarks/
 
 # local config and caches
-config.yaml
+# only the filled-in copy of config.example.yaml at the repository root;
+# run configs under scripts/ and results/ are tracked as provenance
+/config.yaml
 .cache/
 __pycache__/
 *.pyc

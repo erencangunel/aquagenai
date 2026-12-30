@@ -1,0 +1,160 @@
+# =====================================================================
+# AQUAGENAI — Snakemake Pipeline Config (FAZ 0-3)
+# =====================================================================
+# HPC: SLURM cluster; set account and partitions in config.yaml
+# Conda env'leri (onceden kurulu, Snakemake --use-conda ile cagrilir):
+#   - aquagenai-bio   (busco, quast, hmmer, diamond, interproscan, seqkit, snakemake)
+#   - aquagenai-ml    (pytorch-cpu, fair-esm, xgboost, lightgbm, shap, optuna, mlflow)
+# HPC modulleri (Snakemake --use-envmodules ile cagrilir):
+#   - eggnog-mapper/2.1.12  (module load)
+# =====================================================================
+
+# -----------------------------------------------------------
+# Yollar
+# -----------------------------------------------------------
+paths:
+  work_root:    "${AQUAGENAI_WORK_ROOT}"             # repo koku HPC'de
+  data_root:    "${AQUAGENAI_DATA_ROOT}"        # genomlar + db'ler
+  genomes_dir:  "${AQUAGENAI_DATA_ROOT}/genomes"
+  resources:    "${AQUAGENAI_DATA_ROOT}/resources"
+  results:      "results"                                     # rel. work_root
+  benchmarks:   "benchmarks"
+  logs:         "logs"
+  scratch:      "/scratch/$USER"                            # node-local scratch
+
+# -----------------------------------------------------------
+# Veritabani yollari (install_databases_full.sh kurar)
+# -----------------------------------------------------------
+databases:
+  pfam:          "resources/pfam/Pfam-A.hmm"
+  pfam2go:       "resources/pfam/pfam2go.txt"
+  swissprot_dmnd: "resources/swissprot/swissprot.dmnd"
+  eggnog_data:   "${EGGNOG_DATA_DIR}"  # system module DB
+  interpro_home: "resources/interproscan/interproscan-5.70-102.0"
+  gene2go:       "resources/ncbi/gene2go.gz"
+  goa_uniprot:   "resources/uniprot/goa_uniprot_all.gaf.gz"
+  go_obo:        "resources/go/go-basic.obo"
+  busco_lineage: "resources/busco/lineages/actinopterygii_odb12"
+
+# -----------------------------------------------------------
+# Tur listesi — 20 teleost (common name = dir adi)
+# Her dir altinda:
+#   {accession_prefix}_protein.faa.gz
+#   {accession_prefix}_genomic.fna.gz
+#   {accession_prefix}_genomic.gff.gz
+#   {accession_prefix}_cds_from_genomic.fna.gz
+#   md5checksums.txt
+# `accession_prefix` her turde farkli → Snakefile'da glob_wildcards ile bulunur.
+# -----------------------------------------------------------
+species:
+  - atlantic_bluefin_tuna
+  - banded_archerfish
+  - barramundi_perch
+  - blue_tilapia
+  - boesemans_rainbowfish
+  - brown_marbled_grouper
+  - chinese_sucker
+  - common_dab
+  - copperband_butterflyfish
+  - cuckoo_wrasse
+  - european_flounder
+  - giant_grouper
+  - mexican_tetra
+  - northern_pike
+  - pacific_halibut
+  - rainbow_trout
+  - red_bellied_piranha
+  - southern_bluefin_tuna
+  - yellowfin_seabream
+  - yellowfin_tuna
+
+# -----------------------------------------------------------
+# Chunking — buyuk proteome'lari paralel islemek icin
+# -----------------------------------------------------------
+chunking:
+  proteins_per_chunk: 500     # InterProScan + ESM-2 chunk boyu
+  max_chunks:         400     # emniyet ust siniri
+
+# -----------------------------------------------------------
+# Tool parametreleri
+# -----------------------------------------------------------
+tools:
+  busco:
+    mode:    "proteins"
+    lineage: "actinopterygii_odb12"
+    cpu:     8
+
+  hmmer:
+    evalue: 1.0e-5
+    cpu:    4
+
+  diamond:
+    evalue:           1.0e-5
+    max_target_seqs:  5
+    sensitivity:      "--more-sensitive"
+    cpu:              8
+
+  interproscan:
+    applications: "Pfam,SMART,PANTHER,SUPERFAMILY,Gene3D,CDD,PRINTS,ProSiteProfiles"
+    cpu:          8
+    extra_flags:  "--goterms --pathways --disable-precalc --iprlookup"
+
+  eggnog_mapper:
+    cpu:              8
+    tax_scope:        "auto"
+    target_orthologs: "all"
+    go_evidence:      "non-electronic"
+    envmodule:        "eggnog-mapper/2.1.12"     # HPC module, `module load` ile gelir
+
+  esm2:
+    model:      "esm2_t33_650M_UR50D"   # cok yavassa esm2_t30_150M_UR50D'ye dus
+    batch_size: 4
+    max_len:    1022
+    pooling:    "mean"
+    threads:    16
+    dtype:      "float32"
+    # Fine-tune YOK — sadece forward pass
+
+# -----------------------------------------------------------
+# Gold standard
+# -----------------------------------------------------------
+gold_standard:
+  sources:       ["gene2go", "goa_uniprot"]
+  evidence_keep: ["EXP", "IDA", "IPI", "IMP", "IGI", "IEP", "TAS", "IC"]
+  min_per_term:  30
+
+# -----------------------------------------------------------
+# Feature engineering
+# -----------------------------------------------------------
+features:
+  agreement_metrics:   true
+  presence_absence:    true
+  score_aggregations:  ["min", "max", "mean", "median"]
+  domain_arch:         true
+  esm2_stats:          true
+  esm2_pca_components: 64
+  extra_features:
+    - length
+    - low_complexity_frac
+    - signal_peptide_flag
+    - transmembrane_count
+
+# -----------------------------------------------------------
+# Train/val/test split
+# -----------------------------------------------------------
+split:
+  strategy:     "species_aware"
+  test_species: ["pacific_halibut", "chinese_sucker"]
+  val_species:  ["common_dab"]
+  # geri kalani train — LOSO icin her turu sirayla test
+
+# -----------------------------------------------------------
+# Conda env isimleri + HPC modulleri
+# -----------------------------------------------------------
+conda_envs:
+  bio: "aquagenai-bio"
+  ml:  "aquagenai-ml"
+
+envmodules:
+  eggnog_mapper: "eggnog-mapper/2.1.12"    # `module load` ile gelir
+  # HPC module adini dogrula: `module avail eggnog` ciktisi

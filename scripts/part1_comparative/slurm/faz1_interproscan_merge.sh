@@ -23,7 +23,7 @@
 #SBATCH --error=logs/faz1_ips_merge_%A_%a.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
 
 SPECIES=$(get_species $SLURM_ARRAY_TASK_ID)
 IN_DIR=$RESULTS/annotations/interpro/$SPECIES

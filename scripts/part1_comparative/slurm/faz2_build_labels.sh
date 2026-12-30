@@ -30,7 +30,7 @@
 #SBATCH --error=logs/faz2_labels_%j.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
 conda activate "$ML_ENV"
 
 OUT=$RESULTS/labels/gold_standard.parquet

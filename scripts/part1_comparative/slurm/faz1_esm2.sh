@@ -23,7 +23,7 @@
 #SBATCH --error=logs/faz1_esm2_%A_%a.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
 conda activate "$ML_ENV"
 
 MANIFEST=$RESULTS/manifests/chunks.tsv

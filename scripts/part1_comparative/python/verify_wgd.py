@@ -32,13 +32,12 @@ def main() -> None:
 
     # OrthoFinder bu dosyada satirlari etiketler:
     #   '0, '1, '2, '3, ... → kac gen var her OG'de
-    # NOT: ayni etiketler 4 farkli section'da tekrarliyor (count, pct, hist count, hist pct).
-    # Sadece ilkini (count section) al.
     df = pd.read_csv(stats_path, sep="\t", index_col=0)
-    df = df[~df.index.duplicated(keep="first")]
+    df = df[~df.index.duplicated(keep="first")] 
     species = df.columns.tolist()
 
     # Sadece copy-number distribution satirlarini al
+    # OrthoFinder format: '0, '1, '2, ...
     copy_rows = [r for r in df.index if r.startswith("'") and r[1:].isdigit()]
 
     distrib = df.loc[copy_rows].apply(pd.to_numeric, errors="coerce")
@@ -103,3 +102,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

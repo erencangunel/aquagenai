@@ -6,7 +6,6 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=32
-#SBATCH --mem=64G
 #SBATCH --time=04:00:00
 #SBATCH --output=logs/eggnog_reannot_%j.out
 #SBATCH --error=logs/eggnog_reannot_%j.err

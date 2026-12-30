@@ -33,8 +33,7 @@
 #SBATCH --account=YOUR_SLURM_ACCOUNT
 #SBATCH --array=0-19
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=16
-#SBATCH --mem=64G
+#SBATCH --cpus-per-task=64
 #SBATCH --time=12:00:00
 #SBATCH --output=logs/faz1_deeploc_%A_%a.out
 #SBATCH --error=logs/faz1_deeploc_%A_%a.err
@@ -73,3 +72,4 @@ else
     echo "[faz1_deeploc] ERR: results_*.csv yok"
     exit 1
 fi
+

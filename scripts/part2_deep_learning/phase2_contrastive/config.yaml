@@ -1,0 +1,86 @@
+# Paths under `paths` are relative to this file. phase1_root is the existing
+# Phase 1 tree and is read only. Do not write under it.
+seed: 42
+
+phase1_root: ${PHASE1_ROOT}
+
+paths:
+  work: work
+  results: results
+  logs: logs
+
+protein_dim: 1280
+latent_dim: 256
+hidden_dim: 512
+dropout: 0.2
+text_model: sentence-transformers/all-MiniLM-L6-v2
+text_model_revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+text_model_license: apache-2.0
+text_expected_dim: 384
+# Relative to this config file. Snapshot was downloaded off-cluster and copied in.
+text_model_local_path: models_frozen/all-MiniLM-L6-v2
+batch_size: 1024
+lr: 0.001
+weight_decay: 0.0001
+max_epochs: 40
+plateau_patience: 2
+plateau_factor: 0.5
+early_stop_patience: 4
+early_stop_min_delta: 0.0001
+contrastive_temperature: 0.10
+lambda_primary: 0.1
+lambda_candidates: [0.05, 0.1, 0.25]
+min_val_true_positives: 20
+target_val_precision: 0.80
+bootstrap_n: 1000
+family_null_n: 1000
+macro_min_positives: 10
+sensitivity_seeds: [43, 44]
+exempt_species:
+  - spotted_gar
+
+# Written before any test metric is read. Early stopping and checkpointing use
+# val GO micro-AUPRC. A difference within near_tie_delta is broken by val GO
+# macro-AUPRC on terms with at least macro_min_positives validation positives.
+# AÇIK SORU: ReduceLROnPlateau watches validation BCE only, so the contrastive
+# term does not move the learning-rate schedule.
+selection:
+  metric: val_go_micro_auprc
+  tie_break: val_go_macro_auprc
+  near_tie_delta: 0.0001
+plateau_monitor: val_bce
+fmax_grid_step: 0.01
+ic_smoothing_epsilon: 0.0
+depth_relation: is_a
+go_roots:
+  - GO:0008150
+  - GO:0003674
+  - GO:0005575
+named_product_regex: "uncharacteriz|hypothetical|unnamed|^LOC\\d+$|predicted protein|unknown|open reading frame|DUF|protein of unknown function"
+# Read-only extra packages from Phase 1 (umap). Not a write path.
+extra_pythonpath:
+  - ${PHASE1_ROOT}/pydeps
+
+# Recount targets from the finished Phase 1 report. Step 11 measures the files
+# and exits non-zero when a target disagrees. These are checks, not labels.
+reference_counts:
+  n_proteins: 710585
+  n_excl_gar: 691801
+  n_consensus: 603313
+  n_none: 9283
+  n_strict_dark_file: 7852
+  n_train: 482489
+  n_val: 59161
+  n_test: 61663
+  n_train_hogs: 20968
+  n_val_hogs: 2621
+  n_test_hogs: 2621
+  n_go: 117
+  n_pfam: 1000
+  mask_go: 509621
+  mask_pfam: 637088
+  none_called_any: 6365
+  none_uncalled: 2918
+  strict_dark_called_any: 5123
+  strict_dark_uncalled: 2729
+  partial_sharing_train_hog: 40320

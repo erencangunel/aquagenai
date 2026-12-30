@@ -5,7 +5,7 @@ FAZ 4a — Species-level aggregation table (21 satir).
 Her tur icin genome-wide istatistikler. EDA/ML icin ana feature matrisi.
 
 Input:
-    $RESULTS/tables/protein_meta/protein_meta_table_v5.tsv.gz
+    $RESULTS/tables/protein_meta/protein_meta_table_v6.tsv.gz
     $RESULTS/tables/species_metadata.tsv
     $DATABASES/go/go-basic.obo
     $DATABASES/go/goslim_agr.obo
@@ -158,7 +158,7 @@ def main() -> None:
     databases = Path(os.environ.get("DATABASES",
                      "${AQUAGENAI_DATA_ROOT}/databases"))
 
-    meta_path     = results / "tables/protein_meta/protein_meta_table_v5.tsv.gz"
+    meta_path     = results / "tables/protein_meta/protein_meta_table_v6.tsv.gz"
     metadata_path = results / "tables/species_metadata.tsv"
     obo_full      = databases / "go/go-basic.obo"
     obo_slim      = databases / "go/goslim_agr.obo"

@@ -24,7 +24,7 @@
 #SBATCH --error=logs/faz1_hmmer_merge_%A_%a.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
 
 SPECIES=$(get_species $SLURM_ARRAY_TASK_ID)
 IN_DIR=$RESULTS/annotations/hmmer/$SPECIES
@@ -34,7 +34,7 @@ echo "[faz1_hmmer_merge] species=$SPECIES"
 
 # HMMER domtbl: '#' ile baslayan yorum satirlari var. Ilk chunk'in
 # header'ini tutup, diger chunk'larin veri satirlarini ekliyoruz.
-FIRST=$(ls "$IN_DIR"/chunk_*.tbl | head -n1)
+FIRST=$(ls "$IN_DIR"/chunk_*.tbl 2>/dev/null | head -n1 || true)
 {
     head -n 3 "$FIRST"
     for f in "$IN_DIR"/chunk_*.tbl; do

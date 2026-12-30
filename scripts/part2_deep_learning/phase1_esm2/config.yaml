@@ -1,0 +1,74 @@
+# Paths are relative to this file's directory. No cluster paths are hardcoded.
+seed: 42
+
+paths:
+  data: data
+  work: work
+  results: results
+  logs: logs
+
+inspect:
+  min_fasta_meta_match: 0.99
+  min_n0_fasta_match: 0.95
+  exempt_species:
+    - spotted_gar
+
+embed:
+  model_name: esm2_t33_650M_UR50D
+  repr_layer: 33
+  window: 1022
+  stride: 511
+  toks_per_batch: 16000
+  sanity_n: 5
+  sanity_min_cosine: 0.999
+
+split:
+  # Two GroupShuffleSplit steps: 80/20, then the holdout 50/50 -> 80/10/10 of groups.
+  holdout_fraction: 0.2
+  test_within_holdout: 0.5
+
+labels:
+  go_min_train_positives: 200
+  pfam_top_k: 1000
+  go_roots:
+    - GO:0008150
+    - GO:0003674
+    - GO:0005575
+
+train:
+  dropout: 0.3
+  hidden_dims: [512, 256]
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 1024
+  max_epochs: 40
+  plateau_patience: 2
+  plateau_factor: 0.5
+  early_stop_patience: 4
+  early_stop_min_delta: 0.0001
+
+knn:
+  k: 10
+  max_train: 200000
+
+thresholds:
+  min_precision: 0.80
+  min_tp: 20
+
+predict:
+  prob_floor: 0.05
+  top_k: 5
+
+evaluate:
+  macro_min_positives: 10
+  fmax_grid_step: 0.01
+  n_permutations: 1000
+  dark_top_terms: 15
+  umap_consensus_n: 50000
+
+figures:
+  dpi: 300
+
+# Case-insensitive. Products that do NOT match are "named".
+# Empty products are not named (logged assumption).
+named_product_regex: "uncharacteriz|hypothetical|unnamed|^LOC\\d+$|predicted protein|unknown|open reading frame|DUF|protein of unknown function"

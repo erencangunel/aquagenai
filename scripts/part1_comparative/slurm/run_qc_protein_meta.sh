@@ -9,8 +9,7 @@
 #SBATCH --qos=YOUR_CPU_QOS
 #SBATCH --account=YOUR_SLURM_ACCOUNT
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=4
-#SBATCH --mem=8G
+#SBATCH --cpus-per-task=32
 #SBATCH --time=00:30:00
 #SBATCH --output=logs/qc_protein_meta_%j.out
 #SBATCH --error=logs/qc_protein_meta_%j.err

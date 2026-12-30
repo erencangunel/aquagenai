@@ -30,7 +30,7 @@ import upsetplot
 
 _ROOT  = Path(os.environ.get("WORK_ROOT", "."))
 INPUT  = _ROOT / "results/aggregation_tables/4b_orthogroup_level.tsv"
-META   = _ROOT / "results/tables/species_metadata.tsv"
+META   = _ROOT / "results/tables/species_metadata.tsv"  
 OUTDIR = _ROOT / "results/figures/5e"
 OUTDIR.mkdir(parents=True, exist_ok=True)
 

@@ -24,7 +24,7 @@
 #SBATCH --error=logs/faz0_seqkit_%A_%a.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
 conda activate "$BIO_ENV"
 
 SPECIES=$(get_species $SLURM_ARRAY_TASK_ID)

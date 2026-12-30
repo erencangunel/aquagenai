@@ -26,7 +26,8 @@
 #SBATCH --error=logs/faz1_ips_%A_%a.err
 
 set -euo pipefail
-source "$(dirname $0)/../config.sh"
+source "${AQUAGENAI_WORK_ROOT}/config.sh"
+module load $MINIFORGE_MODULE
 conda activate "$BIO_ENV"
 
 MANIFEST=$RESULTS/manifests/chunks.tsv
@@ -47,7 +48,7 @@ echo "[faz1_ips] species=$SPECIES chunk=$CID"
     -i "$CHUNK" \
     -f tsv \
     -o "$OUT" \
-    -appl "Pfam,SMART,PANTHER,SUPERFAMILY,Gene3D,CDD,PRINTS,ProSiteProfiles" \
+    -appl "Pfam,SMART,PANTHER,SUPERFAMILY,Gene3D,CDD,PRINTS,ProSiteProfiles,ProSitePatterns,MobiDBLite,Coils"
     -cpu $SLURM_CPUS_PER_TASK \
     -T "$TMP" \
     --goterms --pathways --disable-precalc --iprlookup

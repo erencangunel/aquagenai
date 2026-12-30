@@ -1,0 +1,133 @@
+# =====================================================================
+# SLURM profile for Snakemake 8.x + executor-plugin-slurm
+# =====================================================================
+# Calistirma:
+#   snakemake --profile profiles/slurm --configfile workflow/config.yaml
+#
+# Kuyruk/partition adlarini HPC'nin kurallarina gore duzenle
+#   (ornek: short / medium / long / gpu). Asagidaki default'lar
+#   ortak bir SLURM setup icin makul baslangic.
+# =====================================================================
+
+executor: slurm
+jobs: 80                     # ayni anda acik is siniri (HPC kota'sina bak)
+latency-wait: 60
+rerun-incomplete: true
+keep-going: true
+use-conda: true              # kurallardaki `conda:` direktifi aktif
+conda-frontend: mamba
+printshellcmds: true
+max-status-checks-per-second: 5
+restart-times: 2             # transient SLURM failure'lara dayan
+
+# -----------------------------------------------------------
+# Default kaynaklar — kural bazinda override edilebilir
+# -----------------------------------------------------------
+default-resources:
+  slurm_partition: "short"
+  slurm_account:   "YOUR_SLURM_ACCOUNT"       # HPC'deki proje kod adin
+  mem_mb:          4000
+  runtime:         120                  # dakika
+  cpus_per_task:   1
+  tmpdir:          "/scratch/$USER/tmp" # node-local scratch varsa
+
+# -----------------------------------------------------------
+# Kural bazinda kaynaklar (rule name -> resources)
+# Snakefile'da `resources:` direktifleri bunu yansitir; burada
+# sadece ust sinir/override mantigi icin repeat ediyoruz.
+# -----------------------------------------------------------
+set-resources:
+  # ----- FAZ 0: decompress + QC (download yok, veriler zaten HPC'de) -----
+  decompress_proteome:
+    slurm_partition: "short"
+    mem_mb:          2000
+    runtime:         15
+    cpus_per_task:   2
+
+  run_busco:
+    slurm_partition: "medium"
+    mem_mb:          16000
+    runtime:         360
+    cpus_per_task:   8
+
+  run_quast:
+    mem_mb:          8000
+    runtime:         60
+    cpus_per_task:   4
+
+  # ----- FAZ 1: klasik anotasyon (chunk bazli) -----
+  chunk_proteome:
+    mem_mb:          4000
+    runtime:         30
+    cpus_per_task:   1
+
+  hmmer_pfam:
+    slurm_partition: "short"
+    mem_mb:          8000
+    runtime:         120
+    cpus_per_task:   4
+
+  diamond_swissprot:
+    slurm_partition: "short"
+    mem_mb:          16000
+    runtime:         90
+    cpus_per_task:   8
+
+  interproscan:
+    slurm_partition: "long"
+    mem_mb:          32000
+    runtime:         720                # chunk basina 12 saat ust sinir
+    cpus_per_task:   8
+
+  eggnog_mapper:
+    slurm_partition: "medium"
+    mem_mb:          64000              # eggNOG DB RAM'e alinca sisirir
+    runtime:         480
+    cpus_per_task:   8
+
+  # ----- FAZ 1: ESM-2 embedding (CPU) -----
+  esm2_embed:
+    slurm_partition: "long"
+    mem_mb:          64000              # 650M model CPU'da kibar olmaz
+    runtime:         1440                # chunk basina 24 saat
+    cpus_per_task:   16
+
+  # ----- FAZ 2: gold standard -----
+  parse_gene2go:
+    mem_mb:          8000
+    runtime:         60
+    cpus_per_task:   2
+
+  parse_goa_uniprot:
+    mem_mb:          16000              # goa_uniprot_all buyuk dosya
+    runtime:         90
+    cpus_per_task:   2
+
+  build_labels:
+    mem_mb:          16000
+    runtime:         60
+    cpus_per_task:   4
+
+  # ----- FAZ 3: feature engineering -----
+  aggregate_tool_outputs:
+    mem_mb:          16000
+    runtime:         90
+    cpus_per_task:   4
+
+  esm2_pca:
+    mem_mb:          32000              # 1280-dim matrislerini yukluyoruz
+    runtime:         60
+    cpus_per_task:   8
+
+  build_meta_features:
+    mem_mb:          32000
+    runtime:         120
+    cpus_per_task:   8
+
+# -----------------------------------------------------------
+# Conda env'leri kural icinde "aquagenai-bio" / "aquagenai-ml"
+# isimleriyle referans aliyoruz. Snakemake --use-conda ile
+# --conda-prefix global env dizinini isaret etmeli:
+#   --conda-prefix /shared/conda/envs
+# veya $CONDA_PREFIX_PATH env var'i set et.
+# -----------------------------------------------------------

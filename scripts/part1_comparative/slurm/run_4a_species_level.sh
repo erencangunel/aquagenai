@@ -4,8 +4,7 @@
 #SBATCH --qos=YOUR_CPU_QOS
 #SBATCH --account=YOUR_SLURM_ACCOUNT
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=4
-#SBATCH --mem=24G
+#SBATCH --cpus-per-task=64
 #SBATCH --time=01:00:00
 #SBATCH --output=logs/4a_species_%j.out
 #SBATCH --error=logs/4a_species_%j.err
