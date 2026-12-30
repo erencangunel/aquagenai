@@ -289,6 +289,13 @@ been silently corrected.
     is undocumented; do not quote it.
 17. **No independent experimental validation.** `external_evidence_manifest.json` records
     `used_as_independent_evidence: false`.
+18. **Two copies of the Part 1 scripts exist and they disagree.** The cluster copy, shipped here, is
+   the one that produced the results; a local copy on the author's machine is an earlier draft. They differ in
+   the eggNOG-mapper taxonomic scope (`--tax_scope 7898` here against `auto` in the draft) and in several SLURM
+   resource requests. Only the cluster copy was used for the reported results, and the draft is not included.
+   Four runner scripts exist only in the draft (`faz1_deeptmhmm.sh`, `run_compare_go.sh`,
+   `run_merge_diamond_go.sh`, `run_merge_gene_id.sh`); they are shipped for completeness, but DeepTMHMM is not
+   among the six annotation tools reported, so that script corresponds to no reported result.
 
 ## Repository layout
 
@@ -306,5 +313,3 @@ been silently corrected.
 ├── results/                      small result tables and figures (see exclusions above)
 └── docs/                         closing report, exploratory findings, Phase 2 outcome, pipeline diagram
 ```
-
-- **Two copies of the Part 1 scripts exist and they disagree.** The cluster copy (shipped here) is the one that produced the results; a local copy on the author's machine is an earlier draft. They differ in the eggNOG-mapper taxonomic scope (`--tax_scope 7898` here versus `auto` in the draft) and in several SLURM resource requests. Only the cluster copy was used for the reported results, and the draft is not included. Four runner scripts exist only in the draft (`faz1_deeptmhmm.sh`, `run_compare_go.sh`, `run_merge_diamond_go.sh`, `run_merge_gene_id.sh`); they are shipped for completeness, but DeepTMHMM is not among the six annotation tools reported, so that script corresponds to no reported result.
